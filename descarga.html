@@ -41,6 +41,8 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
 .check{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:#c9c6d6;margin-top:4px}
 .check input{margin-top:4px;accent-color:var(--primary);width:16px;height:16px}
+.check span{flex:1;min-width:0}
+.check a{color:var(--orange);text-decoration:underline}
 .perk{margin-top:14px;padding:14px 16px;border-radius:12px;border:1px solid rgba(112,64,204,.35);background:rgba(112,64,204,.12);font-size:.85rem;color:var(--muted)}
 .perk b{color:var(--text)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font:inherit;font-weight:700;border:0;border-radius:12px;padding:14px 26px;cursor:pointer;box-shadow:0 8px 28px rgba(255,122,51,.28);transition:all .3s ease}
@@ -117,7 +119,7 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
           <div><label for="nick">Nombre o nick</label><input type="text" id="nick" name="nick" placeholder="Tu nombre de Forjador" autocomplete="nickname"></div>
           <div><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email"></div>
         </div>
-        <label class="check"><input type="checkbox" id="ok" name="consent"> Acepto recibir novedades de Cyber Academy por email. Puedo darme de baja cuando quiera.</label>
+        <label class="check"><input type="checkbox" id="ok" name="consent"><span>Acepto recibir novedades de Cyber Academy por email, según la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>. Puedo darme de baja cuando quiera.</span></label>
         <div class="perk"><b>Recompensa:</b> al sumarte desbloqueás el rango <b>Recluta</b> y XP de bienvenida cuando abra el curso completo.</div>
         <p class="msg" id="msg"></p>
       </form>
@@ -151,7 +153,7 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
       <ul class="lines"><li>Formato PDF / E-Book</li><li>12 capítulos, ejercicios y glosario</li><li>Acceso inmediato</li></ul>
       <div class="total"><span>Total</span><strong>Gratis</strong></div>
       <a class="btn btn--block" id="dl" href="assets/HACKER_Manual_del_Forjador_Digital.pdf" download>Descargar ahora →</a>
-      <p class="legal">Al descargar declaro que tengo edad legal o que cuento con la autorización de un adulto responsable. El email es opcional y solo se usará si aceptás recibir novedades. Más info en la <a href="privacidad.html">política de privacidad</a>.</p>
+      <p class="legal">Al descargar declaro que tengo edad legal o que cuento con la autorización de un adulto responsable. El email es opcional y solo se usará si aceptás recibir novedades; si sos menor de 18, dejalo solo con permiso de un adulto responsable. Más info en la <a href="privacidad.html">política de privacidad</a>.</p>
     </aside>
   </div>
 </main>

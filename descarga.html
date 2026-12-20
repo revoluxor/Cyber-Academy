@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Descargá gratis | HACKER: Manual del Forjador Digital</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0b0b0f;--line:#1f1f2a;--primary:#7040cc;--orange:#ff7a33;--text:#f4f3f7;--muted:#a09eb0}
+*,::before,::after{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Outfit',sans-serif;background:var(--bg);color:var(--text);line-height:1.5;-webkit-font-smoothing:antialiased;min-height:100vh;
+  background-image:radial-gradient(circle at 15% 0,rgba(112,64,204,.22),transparent 45%),radial-gradient(circle at 90% 10%,rgba(255,122,51,.12),transparent 40%)}
+img{max-width:100%;display:block}a{color:inherit;text-decoration:none}
+::selection{background:var(--primary);color:#fff}
+::-webkit-scrollbar{width:8px}::-webkit-scrollbar-thumb{background:#252532;border-radius:4px}::-webkit-scrollbar-thumb:hover{background:#7040cc}
+.wrap{width:min(1060px,100% - 40px);margin-inline:auto}
+.glass{background:rgba(20,20,28,.7);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border:1px solid rgba(255,255,255,.08);box-shadow:0 8px 32px rgba(0,0,0,.37);border-radius:20px}
+.top{border-bottom:1px solid var(--line);background:rgba(11,11,15,.85);backdrop-filter:blur(12px)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px}
+.brand{display:flex;align-items:center;gap:12px;font-weight:800;text-transform:uppercase;letter-spacing:-.02em}
+.brand i{width:36px;height:36px;border-radius:11px;display:grid;place-items:center;background:linear-gradient(135deg,#7040cc,#e0567a);box-shadow:0 6px 20px rgba(112,64,204,.5)}
+.back{font-size:.9rem;color:var(--muted);transition:color .2s}.back:hover{color:#fff}
+.free{display:inline-block;background:rgba(255,122,51,.12);border:1px solid rgba(255,122,51,.4);color:var(--orange);font-weight:800;font-size:.72rem;text-transform:uppercase;padding:5px 12px;border-radius:99px}
+.intro{padding:36px 0 8px}
+.intro h1{font-size:clamp(1.7rem,4vw,2.4rem);font-weight:800;letter-spacing:-.02em;margin:10px 0 6px}
+.intro p{color:var(--muted)}
+.grid{display:grid;grid-template-columns:1.25fr .75fr;gap:28px;padding:24px 0 72px;align-items:start}
+.step{padding:28px;margin-bottom:20px}
+.step h2{font-size:1.15rem;font-weight:700;display:flex;align-items:center;gap:12px;margin-bottom:6px}
+.step h2 b{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-size:.85rem;background:rgba(112,64,204,.2);color:#8e62e0}
+.step h2 b.o{background:rgba(255,122,51,.16);color:var(--orange)}
+.step .sub{color:var(--muted);font-size:.9rem;margin-bottom:18px}
+.opt{font-size:.68rem;font-weight:700;text-transform:uppercase;letter-spacing:.04em;color:var(--muted);border:1px solid var(--line);padding:2px 8px;border-radius:99px;margin-left:auto}
+label{display:block;font-size:.82rem;color:var(--muted);margin:0 0 6px}
+input[type=email],input[type=text]{width:100%;background:#0f0f14;border:1px solid #252532;border-radius:12px;padding:13px 14px;color:var(--text);font:inherit;transition:border-color .2s,box-shadow .2s}
+input::placeholder{color:#5d5b6b}
+input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,64,204,.25)}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
+.check{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:#c9c6d6;margin-top:4px}
+.check input{margin-top:4px;accent-color:var(--primary);width:16px;height:16px}
+.perk{margin-top:14px;padding:14px 16px;border-radius:12px;border:1px solid rgba(112,64,204,.35);background:rgba(112,64,204,.12);font-size:.85rem;color:var(--muted)}
+.perk b{color:var(--text)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font:inherit;font-weight:700;border:0;border-radius:12px;padding:14px 26px;cursor:pointer;box-shadow:0 8px 28px rgba(255,122,51,.28);transition:all .3s ease}
+.btn:hover{transform:translateY(-2px);box-shadow:0 0 30px rgba(255,122,51,.5)}.btn:active{transform:scale(.98)}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.btn--block{width:100%;font-size:1.1rem;padding:18px}
+.btn--ghost{background:transparent;border:1px solid rgba(255,255,255,.18);box-shadow:none;color:var(--text)}
+.btn--ghost:hover{border-color:var(--primary);box-shadow:0 0 24px rgba(112,64,204,.35)}
+.cards2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.cards2 .step{margin:0;transition:transform .4s cubic-bezier(.16,1,.3,1),border-color .4s}
+.cards2 .step:hover{transform:translateY(-5px);border-color:rgba(112,64,204,.4)}
+.cards2 .btn{margin-top:16px}
+.merch{display:flex;gap:8px;margin:14px 0 0}
+.merch span{flex:1;aspect-ratio:1;border-radius:12px;display:grid;place-items:center;font-size:.72rem;font-weight:700;color:#cfc9e6;background:linear-gradient(135deg,rgba(112,64,204,.35),rgba(255,122,51,.2));border:1px solid var(--line)}
+/* Resumen */
+.summary{position:sticky;top:20px;padding:26px}
+.summary h3{font-size:.8rem;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:16px}
+.prod{display:flex;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.prod img{width:76px;height:76px;border-radius:12px;object-fit:cover;border:1px solid var(--line)}
+.prod b{display:block;font-size:1rem;line-height:1.25}.prod small{color:var(--muted)}
+.lines{list-style:none;padding:16px 0;display:grid;gap:8px;font-size:.88rem;color:#c9c6d6}
+.lines li::before{content:"✓ ";color:var(--orange);font-weight:800}
+.total{display:flex;justify-content:space-between;align-items:baseline;padding:16px 0;border-top:1px solid var(--line);margin-bottom:16px}
+.total strong{font-size:1.9rem;font-weight:800;color:var(--orange)}
+.legal{margin-top:14px;font-size:.72rem;color:#7d7b8c;line-height:1.5}
+.legal a{text-decoration:underline}
+/* Éxito */
+.done{display:none;padding:28px;margin-bottom:20px;border-color:rgba(255,122,51,.45)}
+.done.on{display:block}
+.done h2{font-size:1.4rem;margin-bottom:6px}.done p{color:var(--muted);margin-bottom:16px}
+.done .acts{display:flex;gap:12px;flex-wrap:wrap}
+.msg{font-size:.82rem;margin-top:10px;min-height:1.2em}
+.msg.err{color:#ff8a8a}
+@media(max-width:860px){.grid{grid-template-columns:1fr}.summary{position:static;order:-1}.cards2,.row{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="index.html">
+      <i aria-hidden="true"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/><circle cx="12" cy="16" r="1" fill="#fff"/></svg></i>
+      Forjador Digital
+    </a>
+    <a class="back" href="index.html">← Volver</a>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="intro">
+    <span class="free">100% gratis</span>
+    <h1>Tu ejemplar está listo, Forjador.</h1>
+    <p>Descargalo ahora, sin tarjeta y sin vueltas. Lo de abajo es opcional.</p>
+  </div>
+
+  <div class="grid">
+    <div>
+      <!-- Mensaje tras la descarga -->
+      <section class="done glass" id="done" role="status" aria-live="polite">
+        <h2>🔥 ¡Descarga iniciada!</h2>
+        <p>Si no empezó sola, <a id="dl2" href="assets/HACKER_Manual_del_Forjador_Digital.pdf" download style="color:var(--orange);text-decoration:underline">tocá acá</a>. Contale a un amigo: un Forjador más es una persona menos vulnerable.</p>
+        <div class="acts">
+          <a class="btn" id="share" href="#" target="_blank" rel="noopener">Compartir por WhatsApp</a>
+          <a class="btn btn--ghost" href="#apoyar">Apoyar la Academy</a>
+        </div>
+      </section>
+
+      <!-- 1. Email (opcional) -->
+      <form class="step glass" id="form" novalidate>
+        <h2><b>1</b>Sumate al Camino del Forjador <span class="opt">Opcional</span></h2>
+        <p class="sub">Dejá tu email y recibí novedades, la Misión 1 del curso y avisos antes que nadie.</p>
+        <div class="row">
+          <div><label for="nick">Nombre o nick</label><input type="text" id="nick" name="nick" placeholder="Tu nombre de Forjador" autocomplete="nickname"></div>
+          <div><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email"></div>
+        </div>
+        <label class="check"><input type="checkbox" id="ok" name="consent"> Acepto recibir novedades de Cyber Academy por email. Puedo darme de baja cuando quiera.</label>
+        <div class="perk"><b>Recompensa:</b> al sumarte desbloqueás el rango <b>Recluta</b> y XP de bienvenida cuando abra el curso completo.</div>
+        <p class="msg" id="msg"></p>
+      </form>
+
+      <!-- 2 y 3. Donar y Merch -->
+      <div class="cards2" id="apoyar">
+        <section class="step glass">
+          <h2><b class="o">2</b>Aportá a la próxima Forja</h2>
+          <p class="sub">El libro es gratis, pero hacerlo no. Si te sirvió, podés aportar lo que quieras: ayuda a crear más misiones y contenido libre.</p>
+          <!-- CONFIGURAR: link de donación (Mercado Pago, Cafecito, etc.) en DONATE_URL -->
+          <a class="btn btn--ghost" id="donate" href="#" target="_blank" rel="noopener">💜 Hacer un aporte</a>
+        </section>
+        <section class="step glass">
+          <h2><b class="o">3</b>Vestí la Academy</h2>
+          <p class="sub">Stickers, remeras y más para llevar tu rango puesto. Cada compra financia nuevos contenidos.</p>
+          <div class="merch" aria-hidden="true"><span>Stickers</span><span>Remera</span><span>Buzo</span></div>
+          <!-- CONFIGURAR: link de la tienda en MERCH_URL -->
+          <a class="btn btn--ghost" id="merch" href="#" target="_blank" rel="noopener">🛍️ Ver el merch</a>
+        </section>
+      </div>
+    </div>
+
+    <!-- Resumen -->
+    <aside class="summary glass">
+      <h3>Tu descarga</h3>
+      <div class="prod">
+        <!-- IMAGEN: portada (versión reducida, incrustada) -->
+        <img src="data:image/webp;base64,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" alt="Portada del libro" width="76" height="76">
+        <div><b>HACKER: Manual del Forjador Digital</b><small>Cyber Academy</small></div>
+      </div>
+      <ul class="lines"><li>Formato PDF / E-Book</li><li>12 capítulos, ejercicios y glosario</li><li>Acceso inmediato</li></ul>
+      <div class="total"><span>Total</span><strong>Gratis</strong></div>
+      <a class="btn btn--block" id="dl" href="assets/HACKER_Manual_del_Forjador_Digital.pdf" download>Descargar ahora →</a>
+      <p class="legal">Al descargar declaro que tengo edad legal o que cuento con la autorización de un adulto responsable. El email es opcional y solo se usará si aceptás recibir novedades. Más info en la <a href="privacidad.html">política de privacidad</a>.</p>
+    </aside>
+  </div>
+</main>
+
+<script>
+  // ═══ CONFIGURACIÓN (completar antes de publicar) ═══
+  const FORM_ENDPOINT = 'https://formspree.io/f/TU_ID';          // para guardar emails (formspree.io u otro)
+  const DONATE_URL    = 'https://link.mercadopago.com.ar/TU_LINK'; // o cafecito.app/tu-usuario
+  const MERCH_URL     = 'https://tutienda.com/merch';
+  const SITE_URL      = location.origin + location.pathname.replace('descarga.html','');
+
+  document.getElementById('donate').href = DONATE_URL;
+  document.getElementById('merch').href  = MERCH_URL;
+  document.getElementById('share').href  = 'https://wa.me/?text=' + encodeURIComponent('Descargá gratis el Manual del Forjador Digital (ciberseguridad ética): ' + SITE_URL);
+
+  const emailEl = document.getElementById('email');
+  const msg = document.getElementById('msg');
+  const done = document.getElementById('done');
+  const validEmail = v => /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v);
+
+  document.getElementById('dl').addEventListener('click', async () => {
+    const email = emailEl.value.trim();
+    msg.textContent = ''; msg.className = 'msg';
+    // El email es opcional: la descarga siempre se hace.
+    if (email) {
+      if (!validEmail(email)) { msg.textContent = 'Ese email no parece válido; igual te descargamos el libro.'; msg.className = 'msg err'; }
+      else if (document.getElementById('ok').checked && !FORM_ENDPOINT.includes('TU_ID')) {
+        try {
+          await fetch(FORM_ENDPOINT, { method:'POST', headers:{'Accept':'application/json'},
+            body:new FormData(document.getElementById('form')) });
+        } catch (e) { /* si falla el registro, no bloqueamos la descarga */ }
+      }
+    }
+    done.classList.add('on');
+    done.scrollIntoView({ behavior:'smooth', block:'center' });
+  });
+</script>
+</body>
+</html>

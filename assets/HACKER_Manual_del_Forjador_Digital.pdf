@@ -1,1 +1,2420 @@
+HACKER
+Manual del Forjador Digital
+Forja tu poder digital. Conviértete en un hacker ético 
+imparable.
+C Y B E R A C A D E M Y
 
+Copyright 2026 Cyber Academy
+Todos los derechos reservados.
+Queda prohibida, sin autorización escrita del autor, la 
+reproducción total o parcial de esta obra por cualquier 
+medio o procedimiento, incluidos la reprografía y el 
+tratamiento informático, así como la distribución de 
+ejemplares mediante alquiler o préstamo público.
+Tecnología. Manuales. I. Título.
+CDD 600
+Manual del Forjador Digital: Forja tu poder digital. 
+Conviértete en un hacker ético imparable / Cyber 
+Academy
+1ª ed. – San Clemente del Tuyú: Diego A. Orlando 2026.-
+Libro digital, Amazon Kindle
+
+PRÓLOGO
+Sostenés en tus manos —o en tu pantalla— algo distinto 
+de un manual técnico convencional.
+Internet dejó de ser una herramienta hace mucho tiempo. 
+Es el territorio donde ocurre gran parte de la vida de tu 
+generación: ahí estudiás, jugás, hablás con tus amigos, 
+construís una identidad y, cada vez más, ahí también te 
+atacan. No con armas, sino con código, con engaño y, 
+desde hace poco, con inteligencia artificial capaz de imitar 
+la voz de tu madre o el rostro de tu jefe.
+Este libro nació de una convicción simple: la mejor 
+defensa contra ese territorio no es el miedo ni la ignorancia 
+protectora de "no toques eso que es peligroso". Es el 
+conocimiento profundo de cómo funciona todo por dentro. 
+Un bombero no le teme al fuego porque lo entiende. Un 
+médico no le teme al cuerpo humano porque lo estudió. De 
+la misma manera, quien entiende cómo se construye un 
+ataque digital deja de ser una víctima potencial y se 
+convierte en alguien capaz de protegerse a sí mismo, a su 
+familia y, eventualmente, a organizaciones enteras.
+A lo largo de doce capítulos —que aquí llamamos Forjas, 
+porque de eso se trata este libro: de forjar una nueva 
+capacidad, golpe a golpe, con paciencia de artesano— vas 
+a recorrer el camino completo de un hacker ético moderno. 
+Empezás por la mentalidad y las herramientas más 
+básicas: una terminal, un buscador bien usado. Avanzás 
+hacia el lenguaje que hace posible Internet: redes, 
+protocolos, paquetes viajando de un lado al otro del 
+planeta en milisegundos. Después entrás en el territorio del 
+
+conflicto: el malware, los ataques, el análisis forense de lo 
+que queda después de un incidente. Luego, la defensa: 
+criptografía, contraseñas, autenticación. Y finalmente, lo 
+más difícil de todo: entender que la vulnerabilidad más 
+persistente de cualquier sistema no es técnica, es humana, 
+y que la inteligencia artificial ya está siendo usada para 
+explotarla a una escala sin precedentes.
+Cada capítulo de este manual integra, además, una 
+tradición de pensamiento estratégico que antecede a la 
+informática por siglos o milenios: Sun Tzu, Lao Tzu, 
+Maquiavelo, Pekka Himanen, Kevin Mitnick. No es un 
+adorno erudito. Es un recordatorio de que la seguridad —
+de un reino, de una empresa, de una persona— siempre 
+dependió de las mismas cosas: conocer el terreno, 
+conocerse a uno mismo, actuar con disciplina y, sobre 
+todo, elegir bien qué hacer con el poder que se tiene.
+Porque de eso se trata, en el fondo, este libro. No solo de 
+comandos, protocolos y herramientas —aunque los vas a 
+encontrar en abundancia, con ejemplos prácticos y 
+ejercicios para hacer vos mismo—. Se trata de una 
+elección. El conocimiento que vas a adquirir acá es 
+exactamente el mismo que usa un criminal digital. La 
+única diferencia entre vos y esa persona nunca va a ser 
+cuánto sabés. Va a ser qué decidís hacer con lo que sabés.
+Este manual asume que ya elegiste bien. Bienvenido al 
+entrenamiento.
+— El equipo de Cyber Academy
+
+CÓMO ESTÁ 
+ORGANIZADO ESTE 
+MANUAL
+El libro se organiza en doce capítulos progresivos, 
+agrupados en tres bloques de dificultad creciente. Cada 
+capítulo puede leerse de forma bastante autónoma, pero 
+están diseñados para acumularse: los conceptos de un 
+capítulo se dan por conocidos en el siguiente.
+Bloque I — Fundamentos (Capítulos 1 a 4): mentalidad, 
+herramientas básicas, redes y reconocimiento de 
+información pública.
+Bloque II — Amenazas y análisis (Capítulos 5 a 8):
+malware, análisis de ataques, forense digital y criptografía.
+Bloque III — Especialización y futuro (Capítulos 9 a 
+12): seguridad web, autenticación, ingeniería social con 
+inteligencia artificial, y el marco legal y profesional que 
+sostiene todo lo anterior.
+Cada capítulo incluye: una introducción narrativa, el 
+desarrollo técnico del tema con ejemplos y comandos 
+reales, una sección de lectura estratégica que conecta el 
+contenido con un libro clásico de pensamiento, ejercicios 
+prácticos para resolver por tu cuenta, un cuestionario de 
+autoevaluación con respuestas, y un glosario propio. Al 
+final del libro vas a encontrar un Glosario General que 
+reúne y ordena alfabéticamente todos los términos 
+técnicos del manual completo.
+Una aclaración necesaria antes de empezar: todo el 
+contenido práctico de este libro está pensado para 
+
+ejecutarse en entornos de laboratorio, máquinas 
+virtuales propias o plataformas de práctica legales 
+diseñadas para este fin. Ninguna herramienta ni técnica 
+descripta acá debe usarse contra un sistema, red o persona 
+sin autorización explícita y documentada. Este principio 
+—desarrollado en detalle en el Capítulo 12— es la base 
+ética que sostiene todo lo demás.
+
+ÍNDICE
+PRÓLOGO
+CÓMO ESTÁ ORGANIZADO ESTE MANUAL
+CAPÍTULO 1
+EL DESPERTAR DEL FORJADOR
+Mentalidad hacker ética y búsqueda avanzada de 
+información
+CAPÍTULO 2
+DOMINÁ TU MÁQUINA
+La terminal en Windows, macOS y Linux
+CAPÍTULO 3
+EL LENGUAJE DE INTERNET
+Redes, protocolos TCP/IP y análisis de tráfico
+CAPÍTULO 4
+RECONOCIMIENTO OSINT
+Investigación con fuentes abiertas
+CAPÍTULO 5
+MUNDO DEL MALWARE
+Virus, ransomware, spyware y amenazas con 
+inteligencia artificial
+CAPÍTULO 6
+ANÁLISIS DE ATAQUES
+Kill Chain, firewalls, logs y respuesta a incidentes
+CAPÍTULO 7
+FORENSE DIGITAL
+Recuperación de evidencia, análisis de disco y 
+memoria
+CAPÍTULO 8
+COMUNICACIONES SEGURAS
+Criptografía, VPN y anonimato
+
+CAPÍTULO 9
+SEGURIDAD WEB
+OWASP Top 10 y pentesting de aplicaciones
+CAPÍTULO 10
+CONTRASEÑAS Y AUTENTICACIÓN
+Hashing, gestores de contraseñas y el futuro sin 
+contraseñas
+CAPÍTULO 11
+INGENIERÍA SOCIAL E INTELIGENCIA ARTIFICIAL
+Phishing, deepfakes y manipulación psicológica
+CAPÍTULO 12
+ÉTICA, LEGAL Y CARRERA
+Marco legal, Bug Bounty y rutas profesionales
+GLOSARIO GENERAL
+Términos técnicos del manual completo, ordenados 
+alfabéticamente.
+APÉNDICE
+HERRAMIENTAS Y SOFTWARE MENCIONADOS EN ESTE 
+MANUAL
+Listado de referencia rápida. La mayoría son de 
+código abierto y gratuitas.
+EPÍLOGO
+
+CAPÍTULO 1
+El Despertar del Forjador
+Mentalidad hacker ética y búsqueda avanzada de 
+información
+Si alguien te dijo que "hacker" es sinónimo de criminal 
+con capucha tecleando en la oscuridad, te mintió, o vio 
+demasiadas películas malas. Un hacker, en el sentido 
+original de la palabra, es alguien que entiende tan bien un 
+sistema que puede hacer que haga cosas para las que no 
+fue diseñado. Eso, por sí solo, no es ni bueno ni malo. La 
+diferencia entre una persona así y un cibercriminal no está 
+en las herramientas que usa: está en el permiso que tiene y 
+en lo que decide hacer con lo que aprende.
+Este capítulo te introduce a lo que la industria llama 
+hacker ético (o white hat): alguien capacitado para buscar 
+fallas de seguridad con el objetivo de corregirlas, no de 
+explotarlas. No es un rol de villano de película: es la puerta 
+de entrada a una profesión real, con demanda creciente, 
+salarios competitivos y contratos legales de por medio.
+El mito vs. la realidad
+Antes de seguir, conviene desmontar tres mitos comunes.
+Mito 1: los hackers tipean a una velocidad imposible y 
+entran a cualquier sistema en 30 segundos. La realidad 
+es que la mayoría del hacking real es paciencia: leer 
+documentación, probar, fallar, volver a probar, durante 
+horas o días.
+
+Mito 2: hace falta ser un genio de la programación 
+desde la infancia. La curiosidad pesa más que el talento 
+innato al principio. Esto se aprende, no se nace sabiendo.
+Mito 3: todo es cuestión de tener las herramientas 
+correctas. Usar una herramienta sin entender qué hace por 
+dentro convierte a alguien en lo que la comunidad llama, 
+con desprecio, un script kiddie. El objetivo de este manual 
+es exactamente lo contrario: entender el por qué antes de 
+tocar cualquier programa.
+Los tres tipos de hacker
+Sombrero Tipo Qué hace
+White Hat Hacker ético
+Encuentra fallas con 
+permiso, las reporta, 
+cobra por eso
+Black Hat Cibercriminal
+Entra sin permiso, 
+roba, daña o 
+extorsiona
+Grey Hat Zona gris
+Opera sin permiso
+pero sin intención 
+clara de daño; igual 
+ilegal
+Este manual entrena exclusivamente en la vía White Hat. 
+No porque sea la opción más aburrida, sino porque es la 
+única que no termina en un proceso judicial, tiene 
+demanda laboral real y permite usar todo el conocimiento 
+adquirido sin restricciones morales.
+El mindset del hacker ético
+Hay cuatro habilidades que importan más que cualquier 
+comando o programa concreto.
+
+Curiosidad sin filtro. Ante cualquier sistema, aplicación 
+o servicio, la pregunta natural no es solo "¿cómo lo uso?" 
+sino "¿cómo funciona por detrás?" y "¿qué pasa si le 
+mando datos que no espera recibir?".
+Pensamiento no lineal. Los manuales técnicos se leen de 
+principio a fin. Un hacker no necesariamente: sigue el hilo 
+de lo que no entiende, salta entre temas, conecta ideas de 
+campos aparentemente no relacionados (física, psicología, 
+matemática). Esa forma de pensar genera los mejores 
+descubrimientos.
+Tolerancia a la frustración. El noventa por ciento del 
+trabajo real es fallar una y otra vez hasta que algo funciona. 
+Es la misma habilidad que sostiene a alguien intentando 
+superar un desafío difícil en un videojuego: la persistencia 
+es, en sí misma, la habilidad técnica más importante.
+Investigar antes de preguntar. Antes de consultar a otra 
+persona, agotar la propia investigación —el mensaje de 
+error completo, la documentación oficial, un par de 
+fuentes— genera autosuficiencia y respeto en cualquier 
+comunidad técnica.
+Script kiddie vs. hacker ético
+Un script kiddie es alguien que usa herramientas de 
+hacking sin entender cómo funcionan. Descarga un 
+programa, lo ejecuta, no sabe qué está pasando, y cuando 
+algo falla no puede diagnosticarlo. Un hacker ético 
+entiende el por qué antes de ejecutar el qué: cuando algo 
+falla, puede diagnosticar; cuando algo funciona, sabe 
+exactamente por qué funcionó. Esa diferencia separa una 
+carrera profesional de un proceso judicial.
+
+El arsenal de aprendizaje continuo
+Ningún hacker ético aprende solo de un manual estático. 
+Construye un ecosistema de aprendizaje permanente:
+Plataformas de práctica legal: TryHackMe (salas 
+guiadas de hacking ético progresivas), HackTheBox (más 
+avanzado), picoCTF (competencias diseñadas para 
+estudiantes), CyberDefenders (enfocado en defensa y 
+análisis forense).
+Comunidades técnicas: foros y comunidades 
+especializadas en ciberseguridad, siempre entrando 
+primero como observador antes de participar activamente.
+Fuentes confiables: blogs técnicos de empresas de 
+seguridad reconocidas, bases de avisos de 
+vulnerabilidades (CVE de Mitre, Have I Been Pwned), y 
+la documentación oficial de cada herramienta utilizada.
+Búsqueda avanzada: la primera habilidad 
+práctica
+Un motor de búsqueda no es solo una caja donde se 
+escriben preguntas en lenguaje natural. Con los operadores 
+correctos, se convierte en una herramienta de 
+reconocimiento poderosa. A esto se lo conoce como 
+Google Dorking y es completamente legal.
+Operador Función Ejemplo
+"texto 
+exacto"
+Busca esa frase tal 
+cual
+"error de base 
+de datos"
+site: Solo dentro de un 
+dominio
+site:reddit.com 
+ciberseguridad
+
+filetype: Solo archivos de 
+ese tipo
+filetype:pdf 
+hacking ético
+intitle: Esa palabra en el 
+título
+intitle:"index 
+of"
+inurl: Esa palabra en la 
+URL
+inurl:admin 
+login
+-palabra Excluye esa 
+palabra
+python tutorial 
+-snake
+▸ Ejercicio 1.1 — Auditoría de huella digital
+Buscá tu nombre completo entre comillas. Agregale tu 
+ciudad. Probá en la pestaña de imágenes. Buscá tu email 
+entre comillas. Anotá cuántas cosas públicas sobre vos 
+encontraste que no sabías que eran buscables. Esto es 
+exactamente lo que hace un atacante antes de su primer 
+movimiento —y también lo que hace un reclutador 
+laboral—.
+El Código del hacker ético
+Tres reglas que nunca se rompen:
+1. Nunca sin permiso explícito. Si es serio, por escrito, 
+con alcance definido.
+2. Nunca causar daño, ni "sin querer". La ignorancia de 
+la consecuencia no es defensa.
+3. Reportar responsablemente cualquier falla 
+encontrada, sin explotarla ni publicarla antes de dar tiempo 
+a corregirla.
+Este Código no es una sugerencia moral abstracta. Es lo 
+que separa una carrera profesional sólida de un 
+antecedente penal.
+
+❖ Lectura estratégica: El Arte de la Guerra —
+Sun Tzu
+Sun Tzu escribió su tratado militar hace 2.500 años, y 
+sigue siendo lectura obligatoria en academias militares, 
+escuelas de negocios y equipos de ciberseguridad ofensiva 
+en todo el mundo. Su tesis central —conocer el terreno, 
+conocer al adversario, conocerse a uno mismo antes de 
+actuar— es exactamente la lógica de cualquier operación 
+de seguridad seria.
+"Si conocés al enemigo y te conocés a vos mismo, no tenés 
+por qué temer el resultado de cien batallas."
+Aplicado a este manual: el mejor defensor es el que sabe 
+pensar como un atacante. No se puede proteger lo que no 
+se entiende cómo romper.
+"La suprema excelencia consiste en romper la resistencia 
+del enemigo sin luchar."
+En seguridad, el mejor resultado no es responder bien a un 
+ataque: es prevenirlo antes de que ocurra.
+Cuestionario del Capítulo 1
+1. La diferencia fundamental entre un hacker ético y un 
+cibercriminal es:
+a) Las herramientas que usa · b) La velocidad para escribir 
+código · c) El permiso, la intención y qué hace con lo 
+que encuentra · d) El sistema operativo que usa
+2. Un script kiddie es alguien que:
+
+a) Programa videojuegos · b) Usa herramientas de 
+hacking sin entender cómo funcionan · c) Es muy joven 
+para hackear · d) Solo hackea en videojuegos online
+3. ¿Qué hace el operador filetype:pdf en una 
+búsqueda?
+a) Busca solo páginas en español · b) Busca solo archivos 
+PDF · c) Bloquea archivos PDF · d) Traduce el resultado 
+a PDF
+4. Si encontrás una falla de seguridad real, lo correcto 
+según el Código es:
+a) Postearlo en redes para hacerte viral · b) Explotarla para 
+ver hasta dónde llega · c) Reportarla de forma 
+responsable · d) Ignorarla
+5. ¿Cuál de estas NO es una de las cuatro habilidades del 
+mindset hacker?
+a) Curiosidad sin filtro · b) Memorizar todos los 
+comandos de memoria · c) Tolerancia a la frustración · 
+d) Investigar antes de preguntar
+Respuestas: 1-c · 2-b · 3-b · 4-c · 5-b
+
+CAPÍTULO 2
+Dominá tu Máquina
+La terminal en Windows, macOS y Linux
+Mientras la mayoría de los usuarios dependen 
+exclusivamente del mouse para todo, un hacker ético habla 
+directamente con su máquina: sin intermediarios, sin 
+botones, con texto. Eso es la terminal, y después de este 
+capítulo va a ser una de las herramientas más poderosas de 
+tu formación.
+La terminal permite velocidad (un comando hace en 
+segundos lo que quince clics tardan minutos), 
+automatización (encadenar comandos para que la máquina 
+repita tareas sola), control total (hacer exactamente lo que 
+se pide, sin intermediación de una interfaz gráfica) y 
+acceso remoto (controlar sistemas ubicados en cualquier 
+parte del mundo). Y la razón más práctica: cualquier 
+sistema operativo tiene terminal, así que una sola habilidad 
+sirve en todos.
+La terminal en cada sistema operativo
+Windows tiene dos terminales: CMD, la clásica desde los 
+años ochenta, y PowerShell, mucho más potente y la que 
+usan hoy los profesionales de seguridad. Se accede con 
+Win + R y escribiendo cmd o powershell.
+macOS trae la terminal preinstalada usando zsh como 
+shell por defecto desde 2019. Se encuentra en 
+Aplicaciones → Utilidades → Terminal.
+
+Linux es el sistema preferido por la comunidad de 
+seguridad: es de código abierto, totalmente personalizable, 
+y la mayoría de los servidores de internet lo usan. La shell 
+más común es Bash. El símbolo $ en el prompt indica 
+usuario regular; el símbolo # indica administrador 
+(root). Esta distinción es crítica en seguridad.
+Tabla maestra de comandos esenciales
+Acción Windows 
+(CMD)
+Windows 
+(PowerShell) Linux / macOS
+Ver 
+dónde 
+estoy
+cd pwd pwd
+Listar 
+contenido dir ls ls -la
+Entrar a 
+carpeta
+cd nombre cd nombre cd nombre
+Volver 
+atrás cd .. cd .. cd ..
+Crear 
+carpeta
+mkdir 
+nombre
+mkdir 
+nombre
+mkdir 
+nombre
+Crear 
+archivo 
+vacío
+echo. > 
+archivo.tx
+t
+ni 
+archivo.tx
+t
+touch 
+archivo.tx
+t
+Ver 
+contenido 
+de 
+archivo
+type 
+archivo.tx
+t
+cat 
+archivo.tx
+t
+cat 
+archivo.tx
+t
+Copiar 
+archivo
+copy 
+origen 
+destino
+cp origen 
+destino
+cp origen 
+destino
+Mover / 
+renombra
+r
+move 
+origen 
+destino
+mv origen 
+destino
+mv origen 
+destino
+
+Borrar 
+archivo
+del 
+archivo.tx
+t
+rm 
+archivo.tx
+t
+rm 
+archivo.tx
+t
+Ver quién 
+soy
+whoami whoami whoami
+Atención con `rm -rf`: en Linux, este comando borra una 
+carpeta y todo su contenido sin preguntar ni pasar por 
+papelera de reciclaje. Ejecutado como root sobre la raíz 
+del sistema (rm -rf /), borra el sistema operativo 
+completo. Nunca se ejecuta sin estar absolutamente 
+seguro de qué se está borrando.
+Herramientas de red básicas
+`ping` envía paquetes a una dirección para verificar si un 
+host está activo y medir su latencia: ping 
+google.com. En Linux corre indefinidamente hasta 
+Ctrl+C; en Windows envía cuatro paquetes y termina.
+`tracert` (Windows) / `traceroute` (Linux/macOS)
+muestra todos los saltos (routers intermedios) que recorre 
+un paquete hasta el destino: tracert google.com.
+`ipconfig` (Windows) / `ifconfig` (macOS) / `ip addr` 
+(Linux) muestra la configuración de red: IP local, 
+máscara, puerta de enlace (gateway) y servidores DNS. La 
+IP pública propia puede verse con curl ifconfig.me
+desde cualquier terminal.
+`netstat` muestra todas las conexiones de red activas y los 
+puertos en escucha: netstat -an. Una conexión en 
+estado ESTABLISHED hacia una IP no reconocida puede 
+ser una señal de malware comunicándose con su servidor 
+de control.
+
+Linux y la elección de Kali
+La comunidad de seguridad prefiere Linux por cuatro 
+razones: es código abierto (se puede ver exactamente 
+cómo funciona), da control total del sistema, la mayoría de 
+las herramientas de seguridad se desarrollan primero para 
+Linux, y es el sistema que corre en la inmensa mayoría de 
+los servidores de internet.
+Kali Linux es una distribución diseñada específicamente 
+para hacking ético, con más de 600 herramientas de 
+seguridad preinstaladas. Tener Kali instalado no es ilegal; 
+usarlo contra sistemas ajenos sin permiso, sí.
+Cómo armar un laboratorio de práctica
+TryHackMe / picoCTF: máquinas virtuales en la nube 
+accesibles con un clic, sin instalar nada.
+VirtualBox + Kali Linux: una máquina virtual local 
+completa. Requiere al menos 8 GB de RAM y 50 GB de 
+espacio libre.
+WSL2 (Windows Subsystem for Linux): permite correr 
+Linux dentro de Windows sin máquina virtual, instalable 
+con wsl --install desde PowerShell como 
+administrador.
+▸ Ejercicio 2.1 — Reconocimiento de tu propia 
+máquina
+Ejecutá whoami, hostname, ipconfig /all (o ip 
+addr), netstat -an y ping google.com. Anotá 
+qué información devuelve cada comando y qué significa 
+cada dato relevante. Reflexioná: ¿por qué sería importante 
+
+para un atacante conocer la IP de una máquina, y por qué 
+importa que vos también la conozcas?
+❖ Lectura estratégica: Tao Te King — Lao Tzu
+El concepto central del Wu Wei —la acción sin esfuerzo, 
+hacer más haciendo menos— tiene una traducción directa 
+al trabajo con la terminal: un experto no memoriza todos 
+los comandos, aprende la lógica de cómo están 
+organizados y puede deducir lo que no sabe.
+"El agua es lo más blando del mundo, pero puede horadar 
+la roca más dura."
+En seguridad, la persistencia paciente supera cualquier 
+sistema. No se trata de fuerza bruta sino de encontrar el 
+camino de menor resistencia.
+Cuestionario del Capítulo 2
+1. Estás en Linux y querés saber en qué carpeta estás 
+parado. ¿Qué comando usás?
+a) dir · b) cd · c) `pwd` · d) ls
+2. El símbolo # al inicio del prompt en Linux indica que 
+estás operando como:
+a) Usuario estándar · b) Administrador root · c) Usuario 
+invitado · d) Modo de solo lectura
+3. Ejecutás netstat -an y ves una conexión a una IP 
+desconocida en estado ESTABLISHED. Esto podría 
+indicar:
+
+a) Conexión a internet normal · b) Sistema actualizado · c) 
+Posible malware comunicándose con un servidor 
+externo · d) Firewall activo
+4. ¿Cuál es la diferencia principal entre ping y 
+traceroute?
+a) Ping solo funciona en Windows · b) Ping verifica si un 
+host responde; traceroute muestra los saltos 
+intermedios hasta llegar a él · c) Traceroute es más 
+rápido · d) No hay diferencia
+5. ¿Por qué la comunidad de seguridad prefiere Linux para 
+las herramientas de hacking ético?
+a) Interfaz más linda · b) Es más barato · c) Es código 
+abierto, da control total del sistema y la mayoría de las 
+herramientas están diseñadas para él · d) Windows no 
+tiene terminal
+Respuestas: 1-c · 2-b · 3-c · 4-b · 5-c
+
+CAPÍTULO 3
+El Lenguaje de Internet
+Redes, protocolos TCP/IP y análisis de tráfico
+Cuando se escribe una dirección web y se presiona Enter, 
+ocurre una secuencia de eventos invisible: la computadora 
+le pregunta a un servidor DNS la dirección IP 
+correspondiente, inicia una conexión TCP con esa IP, la 
+conexión viaja por el router doméstico, el proveedor de 
+internet y varios routers intermedios, y finalmente el 
+navegador envía una petición HTTP o HTTPS que el 
+servidor responde con el contenido de la página. Todo esto 
+ocurre en menos de medio segundo.
+El modelo TCP/IP: las cuatro capas de internet
+Internet se organiza en cuatro capas independientes, cada 
+una con una responsabilidad específica, donde cada capa 
+solo se comunica con la inmediatamente superior e 
+inferior:
+Capa de Aplicación: lo que ve el usuario final. 
+Protocolos: HTTP, HTTPS, DNS, SMTP, SSH.
+Capa de Transporte: divide los datos en segmentos y 
+controla su entrega. Define los puertos. Protocolos: TCP, 
+UDP.
+Capa de Internet (Red): direccionamiento y 
+enrutamiento entre redes. Define las direcciones IP.
+Capa de Acceso a Red: el hardware físico —cables, 
+WiFi, fibra—. Define las direcciones MAC.
+
+Esta separación importa en seguridad porque los ataques 
+ocurren en capas específicas: SQL Injection y phishing 
+atacan la capa de Aplicación; escaneo de puertos y SYN 
+Flood atacan la capa de Transporte; IP Spoofing y Manin-the-Middle atacan la capa de Red.
+Direcciones IP
+Una dirección IPv4 son cuatro números del 0 al 255 
+separados por puntos (por ejemplo, 192.168.1.105). 
+Existen direcciones privadas, válidas solo dentro de una 
+red local (rangos 10.0.0.0–10.255.255.255, 
+172.16.0.0–172.31.255.255 y 192.168.0.0–
+192.168.255.255), y direcciones públicas, únicas en 
+todo internet y asignadas por el proveedor de servicio. El 
+router traduce entre ambas mediante un proceso llamado 
+NAT.
+TCP vs. UDP
+Característica TCP UDP
+Garantía de entrega Sí No
+Orden garantizado Sí No
+Velocidad Más lento Más rápido
+Uso típico Web, email, SSH Gaming, video, 
+DNS
+TCP es el protocolo "certificado con acuse de recibo": 
+garantiza que todos los paquetes lleguen, en orden, con 
+confirmación. UDP es "carta sin registrar": envía y no 
+verifica, priorizando velocidad. En videojuegos online, 
+
+perder algún paquete es preferible a esperar su 
+confirmación, de ahí que UDP domine ese terreno.
+El Three-Way Handshake
+Antes de enviar datos, TCP establece la conexión en tres 
+pasos: el cliente envía SYN ("quiero conectarme"), el 
+servidor responde SYN-ACK ("de acuerdo, confirmo"), y 
+el cliente confirma con ACK ("perfecto, empecemos"). 
+Este proceso es la base de cómo funciona el escaneo de 
+puertos (si el servidor responde SYN-ACK, el puerto está 
+abierto) y de ataques como el SYN Flood, que satura al 
+servidor con solicitudes de conexión sin completarlas 
+nunca.
+Puertos esenciales
+Puerto Servicio Seguro
+21 FTP No — texto plano
+22 SSH Sí — cifrado
+23 Telnet No — obsoleto
+80 HTTP No — sin cifrar
+443 HTTPS Sí — con TLS
+3389 RDP (escritorio 
+remoto)
+Riesgo si está 
+expuesto a internet
+El puerto 3389 expuesto directamente a internet es uno de 
+los vectores de entrada más comunes para ransomware; 
+nunca debería estar accesible sin pasar antes por una VPN.
+HTTP vs. HTTPS
+
+HTTP transmite todo en texto plano: cualquiera con 
+acceso a la misma red puede leer lo que se envía y recibe. 
+HTTPS agrega una capa de cifrado TLS, de modo que 
+aunque el tráfico sea interceptado, resulta ilegible. El 
+candado del navegador certifica que la conexión está 
+cifrada, pero no garantiza que el sitio sea legítimo: una
+página de phishing puede tener HTTPS perfectamente 
+válido.
+Wireshark: capturar y analizar tráfico real
+Wireshark es el analizador de tráfico de red más usado del 
+mundo. Permite capturar y examinar cada paquete que 
+entra y sale de una máquina en tiempo real. Solo debe 
+usarse en redes donde se tiene permiso explícito —la 
+propia red doméstica sí, la de un tercero sin autorización, 
+no—.
+Instalación: se descarga de la web oficial y, en Windows, 
+requiere instalar además el driver Npcap.
+Filtros esenciales:
+dns → solo paquetes DNS
+http → solo tráfico HTTP sin 
+cifrar
+tcp.port == 443 → solo tráfico HTTPS
+ip.addr == 8.8.8.8 → solo paquetes 
+desde/hacia esa IP
+tcp.flags.syn == 1 → solo paquetes SYN
+Filtrando por dns, se puede ver exactamente a qué 
+dominios consulta una máquina en segundo plano —
+muchas veces aplicaciones que se creían cerradas siguen 
+haciendo consultas—. Filtrando por http, en las 
+conexiones sin cifrar se puede seguir el flujo completo con 
+
+clic derecho → Follow → TCP Stream, viendo el 
+contenido exacto que viajó en texto plano.
+▸ Ejercicio 3.1 — Primera captura de tráfico
+Iniciá una captura de Wireshark en tu interfaz activa. 
+Navegá normalmente durante algunos minutos. Aplicá el 
+filtro dns e identificá al menos cinco dominios consultados 
+por tu máquina. Aplicá el filtro tcp.flags.syn == 1
+y contá cuántas conexiones nuevas se iniciaron durante la 
+captura.
+❖ Lectura estratégica: La Ética del Hacker —
+Pekka Himanen
+Los protocolos estudiados en este capítulo —TCP/IP, 
+HTTP, DNS— son abiertos y están documentados 
+públicamente en los llamados RFC (Request for 
+Comments): cualquier persona puede leerlos, 
+implementarlos y mejorarlos. Esa apertura no es casual: es 
+la ética hacker original aplicada directamente a la 
+infraestructura de internet. Sin ese principio de 
+conocimiento compartido, la red tal como existe hoy no 
+habría sido posible.
+"El hacker trabaja con pasión por el placer del desafío 
+intelectual, no por la obligación o el dinero."
+Cuestionario del Capítulo 3
+1. Estás capturando tráfico con Wireshark en la misma red 
+que alguien visitando un sitio HTTP sin cifrar. ¿Qué podés 
+ver de esa sesión?
+
+a) Nada · b) Solo metadatos · c) El contenido completo, 
+incluyendo usuario y contraseña · d) Solo la IP del 
+servidor
+2. Un juego online usa UDP principalmente porque:
+a) Es más seguro que TCP · b) No necesita internet · c) 
+Prioriza velocidad sobre garantía de entrega · d) TCP 
+no funciona con videojuegos
+3. Tu IP local es 192.168.0.15. ¿Qué tipo de dirección 
+es?
+a) IP pública · b) IP privada · c) IP de loopback · d) 
+Dirección IPv6
+4. Encontrás el puerto 3389 abierto en un servidor 
+Windows expuesto a internet. ¿Cuál es el riesgo?
+a) Ninguno · b) El servidor no accede a internet · c) El 
+servicio de escritorio remoto está expuesto y es un 
+vector de ransomware común · d) El firewall está 
+desactivado
+5. En el Three-Way Handshake, ¿qué significa que un 
+servidor responda RST a un SYN?
+a) Acepta la conexión · b) Rechaza la conexión o el 
+puerto está cerrado · c) Conexión establecida · d) Pide 
+reintentar
+Respuestas: 1-c · 2-c · 3-b · 4-c · 5-b
+
+CAPÍTULO 4
+Reconocimiento OSINT
+Investigación con fuentes abiertas
+OSINT (Open Source Intelligence) es la recolección de 
+información útil usando exclusivamente fuentes públicas 
+y legales. La usan investigadores periodísticos, agencias 
+de inteligencia, equipos de seguridad corporativa y 
+hackers éticos en la fase inicial de cualquier evaluación de 
+seguridad. La regla de oro: si está disponible 
+públicamente, acceder a esa información es legal; lo que 
+no es legal es usarla para atacar, extorsionar o dañar.
+Reconocimiento pasivo vs. activo
+Tipo Qué hace Deja huella en el 
+objetivo
+Pasivo
+Recolecta 
+información sin 
+contactar el objetivo
+No
+Activo
+Interactúa 
+directamente con el 
+objetivo
+Sí
+El reconocimiento pasivo (Whois, Google Dorking, 
+Shodan, redes sociales) es completamente invisible para el 
+objetivo. El activo (ping, escaneo de puertos) deja rastros 
+en los logs.
+Whois: identificación del propietario
+
+Cuando alguien registra un dominio, esa información 
+queda en una base de datos pública consultable con 
+Whois: propietario, email de contacto, servidores DNS y 
+fecha de creación, actualización y vencimiento del 
+dominio. Desde 2018, muchos dominios ocultan estos 
+datos reales tras la privacidad del registrador; cuando eso 
+ocurre, todavía quedan pistas en el historial DNS y los 
+certificados TLS.
+Reconocimiento DNS
+Cada tipo de registro DNS revela algo distinto sobre la 
+infraestructura de un dominio:
+Registro Contenido
+A IP del servidor (IPv4)
+MX Servidor de correo
+NS Servidores DNS autoritativos
+TXT Verificaciones, SPF, DKIM
+CNAME Alias a otro dominio
+Herramientas como DNSDumpster enumeran todos los 
+subdominios conocidos de un dominio en un mapa visual. 
+Los subdominios son uno de los vectores de entrada más 
+comunes en ataques reales porque suelen recibir menos 
+atención que el dominio principal (dev.empresa.com, 
+admin.empresa.com, vpn.empresa.com).
+Google Dorking avanzado
+site:*.empresa.com → 
+enumerar subdominios
+
+site:empresa.com inurl:admin → 
+paneles de administración
+site:empresa.com filetype:env → 
+archivos de configuración expuestos
+site:empresa.com intitle:"index of" → 
+directorios indexados abiertos
+Si un dork revela un directorio o archivo que claramente 
+no debería estar público, el paso correcto es reportarlo al 
+responsable, nunca explorarlo o descargarlo.
+Shodan: el buscador de dispositivos
+Mientras Google indexa páginas web, Shodan indexa 
+dispositivos conectados a internet: cámaras, routers, 
+servidores industriales, impresoras, cualquier cosa con IP 
+pública y puerto abierto. Búsquedas básicas: port:22
+(SSH abierto), country:AR (dispositivos en Argentina), 
+org:"Nombre" (dispositivos de una organización). 
+Para cada resultado, Shodan muestra el banner del servicio 
+y, si la versión de software tiene vulnerabilidades 
+conocidas (CVE), las lista directamente.
+Análisis de metadatos
+Cada archivo digital contiene metadatos ocultos: una foto 
+puede revelar el modelo del teléfono, la fecha exacta y las 
+coordenadas GPS de dónde fue tomada; un documento 
+Word puede exponer el nombre del autor y el historial de 
+ediciones. Exiftool es la herramienta estándar para leerlos 
+y eliminarlos:
+exiftool foto.jpg # leer todos los 
+metadatos
+exiftool -all= foto.jpg # eliminar todos 
+los metadatos
+
+Instagram y Twitter eliminan automáticamente los 
+metadatos al subir contenido; el email o WhatsApp en 
+calidad original, no.
+Have I Been Pwned y Wayback Machine
+Have I Been Pwned permite verificar si un email aparece 
+en alguna de las brechas de datos documentadas: útil para 
+saber si una contraseña puede haber quedado expuesta y, 
+por reutilización, comprometer otros servicios.
+Wayback Machine (web.archive.org) archiva 
+capturas de sitios web desde 1996, permitiendo ver 
+versiones antiguas de páginas, encontrar contenido 
+eliminado o descubrir rutas que el servidor puede seguir 
+sirviendo aunque ya no estén enlazadas.
+▸ Ejercicio 4.1 — Informe OSINT básico
+Elegí un dominio de una organización pública que publique 
+deliberadamente su información de contacto. Realizá: 
+consulta Whois completa, registros DNS principales, 
+búsqueda de subdominios con DNSDumpster y consulta de 
+la IP principal en Shodan. Documentá los hallazgos en un 
+breve informe.
+❖ Lectura estratégica: El Príncipe — Nicolás 
+Maquiavelo
+Maquiavelo fue uno de los primeros pensadores en 
+sistematizar la inteligencia estratégica: conocer al 
+adversario, el terreno y las propias capacidades antes de 
+actuar. Esa es, en esencia, la metodología OSINT 
+formalizada quinientos años después.
+
+"El hombre prudente no deja al azar lo que puede 
+controlar con la previsión."
+Cuestionario del Capítulo 4
+1. OSINT significa:
+a) Online Security Intelligence Technology · b) Open 
+Source Intelligence · c) Operative System Integration 
+Network · d) Official Security Information Network
+2. ¿Por qué un subdominio de desarrollo 
+(dev.empresa.com) representa riesgo de seguridad?
+a) Los subdominios siempre son inseguros · b) Los 
+entornos de desarrollo suelen tener menos controles 
+que producción · c) No es relevante · d) Indica uso de la 
+nube
+3. ¿Qué revela un registro DNS de tipo MX?
+a) La IP del servidor web · b) El servidor de correo del 
+dominio · c) Coordenadas del servidor · d) La versión del 
+sistema operativo
+4. Un servidor aparece en Shodan con el banner "Apache 
+2.0.52". La implicación más importante es:
+a) Que usa Linux · b) Que corre una versión de Apache 
+de más de 20 años, probablemente con 
+vulnerabilidades sin parchear · c) Que pertenece a una 
+empresa grande · d) Que está bien configurado
+5. ¿Qué comando de Exiftool elimina todos los metadatos 
+de una foto?
+
+a) exiftool -delete foto.jpg · b) exiftool 
+-gps=none foto.jpg · c) `exiftool -all= foto.jpg` · 
+d) exiftool --strip foto.jpg
+Respuestas: 1-b · 2-b · 3-b · 4-b · 5-c
+
+CAPÍTULO 5
+Mundo del Malware
+Virus, ransomware, spyware y amenazas con inteligencia 
+artificial
+Malware es la contracción de malicious software: código 
+diseñado para infiltrarse, dañar, robar información o tomar 
+control de un sistema sin consentimiento. Entender cómo 
+funciona no es lo mismo que crearlo o distribuirlo: los 
+médicos estudian patógenos sin infectar pacientes; este 
+capítulo estudia malware para poder detectarlo y 
+neutralizarlo.
+El árbol genealógico del malware
+Virus: se adjunta a archivos legítimos y se reproduce 
+cuando esos archivos se ejecutan; requiere acción del 
+usuario. Los virus de macro en documentos ofimáticos 
+siguen siendo un vector activo en 2026.
+Gusanos (Worms): se propagan solos por la red 
+explotando vulnerabilidades, sin necesitar archivos 
+huésped ni acción humana. El caso histórico WannaCry 
+(2017) infectó más de 230.000 sistemas en 150 países en 
+72 horas, explotando una vulnerabilidad que tenía parche 
+disponible dos meses antes del ataque.
+Troyanos: se disfrazan de software legítimo para que el 
+usuario los instale voluntariamente. Los RAT (Remote 
+Access Trojan) dan al atacante control remoto completo; 
+los Dropper solo instalan otro malware más sofisticado 
+sin ser detectados. El ataque a SolarWinds (2020) insertó 
+
+un troyano dentro de actualizaciones oficiales de software 
+usadas por 33.000 organizaciones.
+Ransomware: cifra los archivos de la víctima —a veces 
+también roba los datos antes de cifrarlos, práctica llamada 
+doble extorsión— y exige un rescate económico. El 
+modelo RaaS (Ransomware as a Service) permite a 
+grupos criminales ofrecer el malware como servicio a 
+distribuidores afiliados a cambio de una comisión.
+Spyware: recolecta información sin conocimiento del 
+usuario. Los keyloggers registran cada tecla presionada; 
+los infostealers roban credenciales guardadas en el 
+navegador y datos bancarios; el stalkerware se usa para 
+vigilancia y acoso en relaciones íntimas.
+Rootkits: operan a nivel del kernel para ocultarse 
+completamente del sistema operativo y de los antivirus, 
+mientras otros componentes maliciosos actúan.
+Botnets: redes de dispositivos infectados controlados 
+remotamente para ataques distribuidos, envío masivo de 
+spam o minería de criptomonedas. La botnet Mirai (2016) 
+infectó millones de dispositivos IoT usando credenciales 
+por defecto que nadie había cambiado.
+Malware con inteligencia artificial
+En 2026, la IA amplió drásticamente la sofisticación de las 
+amenazas: malware polimórfico que muta 
+automáticamente su código para evitar detección por 
+firmas; phishing hiperpersonalizado generado 
+analizando el perfil público de una víctima en redes 
+sociales; y voice cloning capaz de replicar cualquier voz 
+
+con apenas 10 a 30 segundos de audio de muestra, usado 
+en fraudes donde el estafador se hace pasar por un familiar 
+en apuros.
+Vectores de infección más frecuentes
+Phishing, vulnerabilidades sin parchear, credenciales 
+robadas e ingeniería social encabezan la lista de vectores 
+en 2026, seguidos de software pirateado, ataques a la 
+cadena de suministro (supply chain) y drive-by 
+downloads.
+Análisis seguro de malware
+VirusTotal analiza archivos y URLs sospechosas 
+simultáneamente con más de 70 motores antivirus. Si la 
+mayoría de los motores marca un archivo como malicioso, 
+la conclusión es clara; si ninguno lo hace, puede tratarse 
+de malware nuevo aún no catalogado.
+ANY.RUN es una sandbox interactiva online que permite 
+ejecutar archivos sospechosos en un entorno 
+completamente aislado y observar en tiempo real qué 
+procesos crea, a qué IPs se conecta y qué archivos 
+modifica.
+Para diagnosticar un sistema propio: tasklist /v
+(Windows) o ps aux (Linux) para procesos activos; 
+netstat -anb o ss -tulnp para conexiones 
+sospechosas; revisión del registro de inicio automático 
+(reg query en Windows, crontab -l en Linux) para 
+detectar persistencia no autorizada.
+
+Diez contramedidas reales
+Actualizaciones automáticas siempre activas; antivirus 
+combinado con EDR (detección por comportamiento, no 
+solo por firma); la regla de backups 3-2-1 (tres copias, en 
+dos tipos de medio, una desconectada); principio de 
+mínimo privilegio en el uso diario; verificación en 
+sandbox antes de abrir adjuntos inesperados; DNS filtrado 
+que bloquea dominios maliciosos conocidos; firewall 
+activo y revisado; contraseñas únicas gestionadas con un 
+gestor de contraseñas; MFA en todos los servicios 
+importantes; y educación continua, porque el 91% del 
+malware llega por ingeniería social.
+▸ Ejercicio 5.1 — Análisis con VirusTotal
+Buscá en VirusTotal el hash de una muestra de malware 
+históricamente documentada (por ejemplo, de WannaCry). 
+Reportá cuántos motores lo detectan, a qué familia 
+pertenece y cuándo fue visto por primera vez.
+❖ Lectura estratégica: El Espíritu de la Era de la 
+Información — Pekka Himanen
+Himanen argumenta que internet fue construido sobre un 
+modelo de colaboración abierta radicalmente distinto al 
+del capitalismo industrial tradicional. El malware moderno 
+representa exactamente lo opuesto: el mismo 
+conocimiento técnico usado para destruir y extorsionar en 
+lugar de compartir y construir.
+"La ética hacker original no era solo una actitud ante la 
+tecnología, sino ante la vida: la creencia de que el 
+conocimiento compartido eleva a todos."
+
+Cuestionario del Capítulo 5
+1. La diferencia principal entre un virus y un gusano es:
+a) Los virus son más dañinos · b) Los gusanos se 
+propagan solos por la red sin necesitar archivo 
+huésped ni acción del usuario · c) Los virus afectan solo 
+Linux · d) No hay diferencia práctica
+2. El ataque a SolarWinds es un ejemplo de:
+a) Ransomware tradicional · b) Ataque a la cadena de 
+suministro (supply chain attack) · c) Phishing masivo · 
+d) Fuerza bruta
+3. ¿Un backup en disco externo siempre conectado protege 
+contra ransomware?
+a) Sí, siempre · b) No necesariamente: el ransomware 
+puede cifrar también las unidades conectadas 
+alcanzables · c) Depende del sistema operativo · d) Los 
+discos externos son inmunes
+4. ¿Qué hace específicamente un infostealer?
+a) Cifra archivos y pide rescate · b) Se replica por la red · 
+c) Roba credenciales del navegador y datos bancarios, 
+enviándolos al atacante · d) Toma control remoto del 
+escritorio
+5. ¿Qué caracteriza al malware polimórfico?
+a) Solo afecta dispositivos móviles · b) Muta su propio 
+código para evitar la detección por firmas · c) Solo se 
+propaga por USB · d) Requiere conexión a internet 
+permanente
+
+Respuestas: 1-b · 2-b · 3-b · 4-c · 5-b
+
+CAPÍTULO 6
+Análisis de Ataques
+Kill Chain, firewalls, logs y respuesta a incidentes
+El 78% de los incidentes de seguridad reales dejan señales 
+en los logs semanas antes de manifestarse abiertamente. 
+Un analista experimentado no espera a que el ataque 
+ocurra: estudia el comportamiento normal del tráfico hasta 
+poder detectar cualquier anomalía.
+El Cyber Kill Chain
+Modelo de siete fases desarrollado por Lockheed Martin 
+que describe la secuencia típica de un ataque sofisticado:
+1. Reconocimiento — recolección de información 
+(técnicas OSINT del Capítulo 4)
+2. Armamento — creación o adaptación del 
+malware/exploit
+3. Entrega — el ataque llega al objetivo (phishing, USB, 
+sitio comprometido)
+4. Explotación — el código se ejecuta aprovechando una 
+vulnerabilidad
+5. Instalación — el malware se instala y establece 
+persistencia
+6. Comando y Control (C2) — el malware se conecta al 
+servidor del atacante
+
+7. Acción sobre objetivos — el atacante logra su meta 
+final
+El valor práctico del modelo: un ataque puede 
+interrumpirse en cualquiera de las siete fases, y cuanto más 
+temprano se corte la cadena, menos daño se produce.
+Firewalls
+Un firewall examina el tráfico entrante y saliente 
+decidiendo si lo permite según reglas definidas. El 
+firewall con estado (stateful) mantiene una tabla de 
+conexiones activas y evalúa cada paquete en el contexto 
+de su conversación TCP completa. El Next-Generation 
+Firewall (NGFW) agrega inspección profunda de 
+paquetes e identificación de aplicaciones. Las reglas se 
+evalúan en orden, y la última siempre debería ser 
+"bloquear todo lo que no esté explícitamente permitido".
+IDS e IPS
+Un IDS (Intrusion Detection System) monitorea el tráfico 
+en busca de comportamiento sospechoso y genera alertas, 
+sin bloquear nada. Un IPS (Intrusion Prevention System) 
+hace lo mismo pero además bloquea automáticamente el 
+tráfico malicioso detectado. Snort es el IDS de código 
+abierto de referencia, basado en reglas que definen 
+patrones de tráfico sospechoso.
+Análisis de logs
+
+Los logs son el registro cronológico de todo lo relevante 
+que ocurre en un sistema. En Linux, 
+/var/log/auth.log registra autenticaciones:
+grep "Failed password" /var/log/auth.log | tail 
+-50
+grep "Failed password" /var/log/auth.log | awk 
+'{print $11}' | sort | uniq -c | sort -rn
+Un mismo IP con cientos de intentos fallidos en pocos 
+minutos indica ataque de fuerza bruta. En Windows, los 
+IDs de evento de seguridad más relevantes son: 4624
+(login exitoso), 4625 (login fallido), 4720 (cuenta creada) 
+y 4728 (usuario agregado a grupo privilegiado).
+Detección de anomalías con Wireshark
+El beaconing —conexiones periódicas a intervalos 
+regulares desde un proceso hacia la misma IP externa— es 
+la señal característica de comunicación con un servidor de 
+comando y control. Filtros útiles: tcp.flags.syn==1 
+and tcp.flags.ack==0 para detectar escaneo de 
+puertos; http.request.method=="POST" para 
+detectar posible exfiltración de datos.
+Honeypots
+Un honeypot es un sistema o archivo señuelo diseñado 
+para atraer atacantes y registrar sus acciones: cualquier 
+interacción con él es, por definición, sospechosa. 
+Canarytoken (canarytokens.org) permite generar 
+archivos o enlaces trampa gratuitos que notifican con IP y 
+hora exacta cuando alguien interactúa con ellos —útil para 
+detectar intrusos que ya lograron entrar a una red—.
+
+Respuesta a incidentes
+El marco NIST SP 800-61 define cuatro fases: 
+Preparación (backups, roles, playbooks definidos antes 
+del incidente), Detección y Análisis (identificar el alcance 
+del ataque), Contención, Erradicación y Recuperación
+(aislar sistemas, bloquear IPs, restaurar desde backup 
+limpio) y Actividades Post-Incidente (documentación, 
+análisis de causa raíz, mejora de defensas).
+El error más común durante un incidente activo es apagar 
+el sistema comprometido de inmediato: esto destruye 
+evidencia volátil —memoria RAM, conexiones activas, 
+procesos— que es invaluable para la investigación. El 
+orden correcto es capturar primero la evidencia volátil 
+(netstat, lista de procesos, usuarios conectados) y solo 
+después aislar el sistema de la red sin apagarlo.
+▸ Ejercicio 6.1 — Mapeo de Kill Chain
+Elegí un incidente de ransomware documentado 
+públicamente. Para cada una de las siete fases del Kill 
+Chain, identificá qué hizo el atacante y qué control de 
+seguridad podría haberlo interrumpido en esa fase 
+específica.
+❖ Lectura estratégica: El Arte de la Guerra —
+aplicación avanzada
+"El general que gana la batalla hace muchos cálculos 
+antes de que comience la batalla."
+La preparación —Fase 1 del marco NIST— es 
+exactamente ese cálculo previo: playbooks, roles definidos 
+
+y backups probados antes de que ocurra cualquier 
+incidente.
+Cuestionario del Capítulo 6
+1. En el Kill Chain, ¿en qué fase el malware establece 
+comunicación con el servidor del atacante?
+a) Explotación · b) Instalación · c) Comando y Control · 
+d) Acción sobre objetivos
+2. Se detectan 500 intentos de login SSH fallidos desde la 
+misma IP en 2 minutos. ¿Qué acción es correcta?
+a) Ignorarlo, es tráfico normal · b) Bloquear la IP en el 
+firewall y verificar si algún intento tuvo éxito · c) 
+Apagar el servidor · d) Es un falso positivo
+3. La diferencia fundamental entre IDS e IPS es:
+a) El IDS usa firmas, el IPS comportamiento · b) El IDS 
+es para redes, el IPS para hosts · c) El IDS detecta y 
+alerta; el IPS detecta y bloquea automáticamente · d) 
+El IDS es de código abierto
+4. ¿Por qué apagar de inmediato un sistema comprometido 
+es un error durante la respuesta a un incidente?
+a) Puede dañar el hardware · b) Se pierde la evidencia 
+volátil (RAM, conexiones, procesos) crucial para la 
+investigación · c) El malware podría activarse · d) No es 
+un error
+5. Un canarytoken de tipo archivo notifica cuando:
+
+a) El archivo es modificado · b) El archivo es eliminado · 
+c) El archivo es abierto, revelando IP y hora del acceso
+· d) El archivo es copiado
+Respuestas: 1-c · 2-b · 3-c · 4-b · 5-c
+
+CAPÍTULO 7
+Forense Digital
+Recuperación de evidencia, análisis de disco y memoria
+Cuando se elimina un archivo, el sistema operativo no 
+borra su contenido: marca el espacio como disponible para 
+reutilizar. Los datos originales permanecen intactos hasta 
+que algo nuevo se escribe encima. Esta es la premisa que 
+sostiene toda la disciplina forense digital: la identificación, 
+preservación, análisis y presentación de evidencia digital 
+de forma válida para un proceso legal o investigativo.
+Los cuatro principios fundamentales
+Preservar antes de analizar: siempre se trabaja sobre una 
+copia forense exacta (imagen bit a bit), nunca sobre el 
+original, que queda intacto en custodia.
+Documentar todo: cada acción, con timestamp, 
+herramienta usada y resultado obtenido.
+Trabajar de volátil a no volátil: primero se recolecta lo 
+que se pierde al apagar (memoria RAM, conexiones 
+activas), después el disco.
+Mantener la cadena de custodia: cada traspaso de la 
+evidencia queda registrado sin excepción.
+Crear y verificar una imagen forense
+sudo dd if=/dev/sdb of=/ruta/imagen.dd bs=4096 
+status=progress
+sudo sha256sum /dev/sdb > hash_original.txt
+sha256sum imagen.dd > hash_imagen.txt
+
+diff hash_original.txt hash_imagen.txt # 
+deben coincidir
+Los timestamps MACB
+Cada archivo tiene hasta cuatro marcas de tiempo: 
+Modified (última modificación de contenido), Accessed 
+(última lectura), Changed (última modificación de 
+metadatos) y Birth (creación). La manipulación deliberada 
+de estos valores para confundir una investigación se llama 
+timestomping, y herramientas forenses pueden detectar 
+inconsistencias en ellos.
+Autopsy
+Autopsy es la herramienta de análisis forense de disco de 
+código abierto más usada del mundo, con interfaz gráfica 
+accesible. Permite recuperar archivos eliminados, analizar 
+historial de navegación, revisar dispositivos USB 
+conectados históricamente y generar una timeline visual 
+de toda la actividad del sistema.
+Análisis de memoria RAM con Volatility
+La RAM contiene información que no existe en ningún 
+otro lugar: procesos activos, conexiones de red del 
+momento exacto del incidente, y en muchos casos, 
+malware que opera exclusivamente en memoria sin dejar 
+archivo alguno en disco —el llamado fileless malware—
+.
+vol -f volcado.raw windows.pslist # 
+procesos activos
+vol -f volcado.raw windows.psscan # 
+escaneo directo de memoria (detecta ocultos)
+
+vol -f volcado.raw windows.netstat # 
+conexiones al momento del volcado
+vol -f volcado.raw windows.malfind # busca 
+código inyectado sin archivo en disco
+vol -f volcado.raw windows.cmdline # 
+argumentos de línea de comandos por proceso
+Si un proceso aparece en psscan pero no en pslist, es 
+un proceso oculto: señal directa de rootkit activo.
+Artefactos del sistema Windows
+Los archivos Prefetch (C:\Windows\Prefetch) 
+registran qué ejecutables corrieron y cuándo, incluso si el 
+archivo original ya fue eliminado. Las claves del registro 
+de inicio automático (HKCU\...\Run) muestran qué se 
+ejecuta al iniciar sesión. Los archivos LNK y las Jump 
+Lists conservan rutas y metadatos de archivos abiertos 
+recientemente, sobreviviendo a la eliminación del archivo 
+original.
+El historial del navegador como evidencia
+Chrome, Firefox y Edge almacenan su historial en bases 
+de datos SQLite locales, consultables directamente:
+sqlite3 History "SELECT 
+datetime(last_visit_time/1000000-
+11644473600,'unixepoch'), url, title FROM urls 
+ORDER BY last_visit_time DESC LIMIT 50;"
+Construir una timeline forense
+El producto final de cualquier investigación es una 
+timeline: la secuencia cronológica de todos los eventos 
+relevantes, reconstruida a partir de múltiples fuentes de 
+evidencia (disco, memoria, logs, red). Herramientas como 
+
+log2timeline / Plaso automatizan buena parte de este 
+proceso combinando artefactos de distintas fuentes en un 
+único cronograma exportable.
+▸ Ejercicio 7.1 — Auditoría de artefactos propios
+Con permiso sobre tu propia máquina, revisá los archivos 
+Prefetch más recientes, las claves de registro de inicio 
+automático y el historial de dispositivos USB. Documentá 
+tres hallazgos que te sorprendan.
+❖ Lectura estratégica: La Ética del Hacker — la 
+tensión entre forense y privacidad
+El forense digital existe para penetrar la privacidad en 
+busca de evidencia, lo que genera una tensión real con los 
+valores de privacidad individual que defiende la ética 
+hacker original. Esa tensión se resuelve solo con límites 
+claros: autorización legal explícita, documentación 
+objetiva y discreción absoluta con los datos personales 
+involucrados.
+Cuestionario del Capítulo 7
+1. Cuando se elimina un archivo, ¿qué ocurre realmente 
+con los datos?
+a) Se borran de inmediato y para siempre · b) El espacio 
+se marca como disponible pero el contenido permanece 
+hasta ser sobrescrito · c) Se mueven a la papelera 
+automáticamente · d) Se cifran y luego se eliminan
+2. ¿Por qué se trabaja siempre sobre una copia y nunca 
+sobre el original en forense digital?
+
+a) El original puede ser muy grande · b) Para mantener 
+la cadena de custodia y no alterar la evidencia · c) Las 
+herramientas no pueden leer discos físicos · d) El original 
+se destruye después de copiar
+3. El comando windows.malfind de Volatility 
+detecta:
+a) Archivos maliciosos en disco · b) Regiones de 
+memoria con código ejecutable sin archivo 
+correspondiente en disco (fileless malware) · c) 
+Conexiones de red sospechosas · d) Claves de registro 
+modificadas
+4. ¿Por qué son valiosos los archivos Prefetch en una 
+investigación forense?
+a) Aceleran el inicio del sistema · b) Son copias de 
+seguridad · c) Registran qué ejecutables corrieron y 
+cuándo, aunque hayan sido eliminados después · d) No 
+pueden ser modificados por malware
+5. Un archivo tiene un timestamp Modified tres horas 
+anterior al momento en que su supuesta creación. Esto 
+sugiere:
+a) Error de herramienta · b) Posible timestomping o que 
+el archivo existía antes y fue renombrado · c) Descarga 
+desde internet · d) Zona horaria incorrecta
+Respuestas: 1-b · 2-b · 3-b · 4-c · 5-b
+
+CAPÍTULO 8
+Comunicaciones Seguras
+Criptografía, VPN y anonimato
+Cada mensaje que viaja por internet atraviesa routers, 
+proveedores de servicio y servidores que no están bajo 
+control directo del emisor ni del receptor. Sin cifrado, 
+cualquiera con acceso a esos puntos intermedios puede 
+leer el contenido. La criptografía es la única defensa real, 
+y no depende de la confianza sino de la matemática.
+Cifrado simétrico
+Usa la misma clave para cifrar y descifrar. AES
+(Advanced Encryption Standard), especialmente en su 
+versión de 256 bits, es el estándar global usado en WiFi, 
+TLS, BitLocker y las principales apps de mensajería. Su 
+limitación estructural: ¿cómo compartir la clave sin que 
+sea interceptada en el camino?
+openssl enc -aes-256-cbc -salt -pbkdf2 -in 
+archivo.txt -out archivo.enc
+openssl enc -d -aes-256-cbc -pbkdf2 -in 
+archivo.enc -out archivo_descifrado.txt
+Cifrado asimétrico
+Usa un par de claves matemáticamente relacionadas: una 
+pública, que se comparte libremente, y una privada, que 
+nunca se comparte. Lo cifrado con la clave pública solo 
+puede descifrarse con la clave privada correspondiente, lo 
+que resuelve el problema de intercambio de claves del 
+cifrado simétrico. RSA y ECC (más eficiente, con claves 
+
+más pequeñas para el mismo nivel de seguridad) son los 
+algoritmos de referencia.
+El mismo mecanismo, usado a la inversa, produce firmas 
+digitales: si algo se cifra con la clave privada propia, 
+cualquiera con la clave pública correspondiente puede 
+verificar que fue firmado por esa persona y que no fue 
+modificado después.
+GPG en la práctica
+gpg --full-generate-key 
+# generar par de claves
+gpg --armor --export tu@email.com 
+# exportar clave pública
+gpg --encrypt --recipient destino@email.com --
+armor archivo.txt # cifrar para alguien
+gpg --decrypt archivo.txt.asc > 
+archivo_descifrado.txt # descifrar lo 
+recibido
+TLS y el candado del navegador
+El candado del navegador indica que la conexión usa TLS
+(Transport Layer Security). El proceso de establecerla se 
+llama TLS Handshake: el navegador y el servidor negocian 
+algoritmos de cifrado, el servidor presenta su certificado 
+digital, y ambos acuerdan una clave de sesión única sin 
+que esa clave viaje por la red (mediante ECDH). El 
+certificado, emitido por una Autoridad Certificadora (CA) 
+dentro de una cadena de confianza llamada PKI, prueba 
+que el servidor es quien dice ser —pero no garantiza que 
+el sitio sea legítimo, solo que la conexión está cifrada—.
+VPN: el túnel cifrado
+
+Una VPN crea un túnel cifrado entre el dispositivo y un 
+servidor remoto: el proveedor de internet solo ve la 
+conexión al servidor VPN, no lo que ocurre después, y en 
+redes WiFi públicas el tráfico queda protegido de 
+interceptación. WireGuard es el protocolo VPN más 
+moderno de 2026: con apenas cuatro mil líneas de código 
+frente a las cuatrocientas mil de OpenVPN, es mucho más 
+simple de auditar.
+curl ifconfig.me # verificar IP antes de 
+conectar la VPN
+# [activar la VPN]
+curl ifconfig.me # debería mostrar la IP del 
+servidor VPN
+Tor: anonimato en capas
+En lugar de un único servidor intermediario, Tor enruta el 
+tráfico a través de tres nodos aleatorios, cada uno con su 
+propia capa de cifrado: el nodo de entrada conoce el origen 
+pero no el destino final, el nodo de salida conoce el destino 
+pero no el origen, y el nodo intermedio no conoce ninguno 
+de los dos. Tor no es infalible: si se inicia sesión en una 
+cuenta personal dentro de la red Tor, esa cuenta revela la 
+identidad igualmente.
+Herramientas de comunicación segura 
+recomendadas
+Signal ofrece cifrado de extremo a extremo por defecto en 
+todos los mensajes y llamadas, con metadatos mínimos y 
+código abierto auditable. ProtonMail cifra el correo entre 
+cuentas Proton de forma nativa y opera bajo jurisdicción 
+suiza. Ninguna de estas garantías aplica a SMS tradicional, 
+que viaja sin cifrado alguno.
+
+▸ Ejercicio 8.1 — Cifrado de mensajes con GPG
+Generá tu par de claves GPG. Exportá tu clave pública. 
+Intercambiá claves públicas con otra persona y enviale un 
+mensaje cifrado que solo ella pueda descifrar con su clave 
+privada.
+❖ Lectura estratégica: Tao Te King — el secreto 
+como forma de poder
+"El que sabe no habla. El que habla no sabe."
+En seguridad operacional, la información sobre las propias 
+defensas es en sí misma un dato valioso para cualquier 
+adversario. La discreción no es cobardía: es estrategia.
+Cuestionario del Capítulo 8
+1. La diferencia fundamental entre cifrado simétrico y 
+asimétrico es:
+a) El simétrico es más seguro · b) El simétrico usa la 
+misma clave para cifrar y descifrar; el asimétrico usa 
+un par de claves · c) El asimétrico solo sirve para emails 
+· d) El simétrico es más moderno
+2. Recibís un archivo cifrado con vuestra clave pública 
+GPG. ¿Qué necesitás para descifrarlo?
+a) La clave pública de quien lo envió · b) La clave privada 
+de quien lo envió · c) Tu propia clave privada · d) Una 
+contraseña acordada
+3. WireGuard se considera más seguro que OpenVPN 
+principalmente porque:
+
+a) Usa un cifrado más fuerte · b) Su código base es mucho 
+más pequeño, lo que facilita la auditoría y reduce 
+vulnerabilidades ocultas · c) Solo funciona en Linux · d) 
+Es más nuevo, por lo tanto más seguro
+4. En la red Tor, el nodo de salida conoce:
+a) Quién sos y a dónde vas · b) Solo quién sos · c) Solo a 
+dónde vas, no quién sos · d) Nada, todo está cifrado en 
+todos los nodos
+5. Con una VPN activa en una red WiFi pública, alguien 
+captura el tráfico con un analizador de paquetes. ¿Qué 
+puede ver?
+a) Todo el tráfico en texto plano · b) Que hay conexión a 
+un servidor VPN, con datos cifrados e ilegibles · c) Los 
+sitios visitados pero no el contenido · d) Nada en absoluto
+Respuestas: 1-b · 2-c · 3-b · 4-c · 5-b
+
+CAPÍTULO 9
+Seguridad Web
+OWASP Top 10 y pentesting de aplicaciones
+Las aplicaciones web más grandes del mundo, con equipos 
+de miles de ingenieros, son comprometidas todos los años 
+por vulnerabilidades fundamentalmente simples: un 
+campo de texto que no valida lo que recibe, una sesión que 
+no expira correctamente, un endpoint que no verifica 
+permisos. El OWASP Top 10 —publicado por la 
+organización sin fines de lucro Open Web Application 
+Security Project— es la referencia estándar de la industria 
+para priorizar estas vulnerabilidades.
+Nota: todo el contenido práctico de este capítulo se 
+ejecuta exclusivamente en aplicaciones diseñadas para 
+práctica legal, como DVWA (Damn Vulnerable Web 
+Application) o los laboratorios de PortSwigger Web 
+Security Academy.
+SQL Injection
+Ocurre cuando el input de un usuario se ejecuta como 
+código SQL directamente en la base de datos, por falta de 
+validación. El ejemplo clásico: una consulta construida 
+concatenando el input del usuario permite que, ingresando 
+admin'--, la comparación de contraseña quede 
+comentada y el atacante acceda sin conocerla. Usando 
+UNION SELECT es posible extraer estructuras completas 
+de la base de datos: nombres de tablas, columnas y hasta 
+credenciales de usuarios.
+
+Defensa: prepared statements (consultas parametrizadas) 
+que separan estrictamente el código SQL de los datos del
+usuario, de modo que ningún input, sin importar su 
+contenido, puede alterar la estructura de la consulta.
+Cross-Site Scripting (XSS)
+Ocurre cuando una aplicación incluye datos del usuario en 
+su output sin sanitizar, permitiendo inyectar JavaScript 
+que se ejecuta en el navegador de otras víctimas. El XSS 
+Reflected viaja en la URL y se refleja en la respuesta; el 
+XSS Stored —el más peligroso— se guarda en la base de 
+datos y afecta a todo visitante sin que tenga que hacer clic 
+en nada; el XSS DOM se ejecuta enteramente en el cliente.
+Defensa: escapar siempre el output HTML de cualquier 
+dato proveniente del usuario, y aplicar cabeceras ContentSecurity-Policy que restrinjan qué scripts puede ejecutar el 
+navegador.
+Broken Access Control e IDOR
+La vulnerabilidad número uno del OWASP Top 10 actual. 
+IDOR (Insecure Direct Object Reference) ocurre cuando 
+una aplicación usa identificadores predecibles en URLs 
+sin verificar si el usuario autenticado tiene permiso real 
+sobre ese recurso específico —cambiar 
+/factura/1042 por /factura/1043 y acceder a la 
+factura de otra persona—.
+Defensa: en cada endpoint, verificar explícitamente en el 
+servidor que el recurso solicitado pertenece al usuario 
+
+autenticado, sin confiar nunca en que el cliente no 
+manipulará los identificadores.
+CSRF
+Engaña al navegador ya autenticado de una víctima para 
+que ejecute acciones no deseadas en su nombre, 
+aprovechando que las cookies de sesión se envían 
+automáticamente en cualquier petición al dominio 
+correspondiente.
+Defensa: tokens únicos por sesión incluidos en cada 
+formulario, verificados en el servidor antes de procesar la 
+acción.
+Autenticación rota
+Incluye ataques de fuerza bruta (probar todas las 
+combinaciones posibles) y credential stuffing (usar 
+credenciales filtradas de otras brechas, aprovechando la 
+reutilización de contraseñas). El session hijacking
+consiste en robar la cookie de sesión de otra persona —vía 
+XSS o interceptación en redes sin cifrar— para 
+impersonarla sin conocer su contraseña.
+Defensa: rate limiting que bloquea intentos excesivos, 
+MFA obligatorio, y tokens de sesión con suficiente 
+entropía criptográfica.
+Herramientas del pentester web
+Burp Suite funciona como proxy entre el navegador y el 
+servidor, permitiendo interceptar, analizar y modificar 
+cualquier petición HTTP antes de que llegue a destino. Su 
+
+flujo típico: interceptar en Proxy, analizar manualmente en 
+Repeater, automatizar pruebas con listas de payloads en 
+Intruder, y escanear vulnerabilidades conocidas con 
+Scanner.
+Otras herramientas complementarias: Nikto (escaneo 
+básico de vulnerabilidades web), Gobuster
+(descubrimiento de directorios y archivos ocultos) y 
+SQLMap (automatización de la detección y explotación 
+de SQL Injection en entornos autorizados).
+El reporte de pentesting
+El resultado final de cualquier evaluación de seguridad 
+web profesional es un informe estructurado: resumen 
+ejecutivo, y por cada vulnerabilidad encontrada, su 
+identificación, criticidad estimada (usualmente con la 
+escala CVSS), pasos de reproducción, evidencia, impacto 
+potencial para una audiencia no técnica, y remediación 
+recomendada.
+▸ Ejercicio 9.1 — Detección de SQL Injection
+En un entorno de práctica como DVWA en su nivel más 
+bajo de seguridad, verificá si el campo de búsqueda es 
+vulnerable probando 1' OR '1'='1. Documentá qué 
+cambia en la respuesta del servidor.
+❖ Lectura estratégica: El Arte de la Guerra — la 
+web como campo de batalla infinito
+"Ataca cuando el enemigo no está preparado. Aparece 
+cuando no te esperan."
+
+Los ataques web más exitosos ocurren en momentos de 
+transición: el lanzamiento de una nueva funcionalidad, un 
+despliegue apurado a último momento. La vigilancia 
+constante en esos puntos de cambio es la defensa más 
+efectiva.
+Cuestionario del Capítulo 9
+1. Un desarrollador construye una consulta concatenando 
+directamente el input del usuario. La defensa correcta es:
+a) Usar HTTPS en el sitio · b) Tener firewall activo · c) 
+Usar prepared statements que separen código de datos
+· d) Cifrar la base de datos
+2. Un comentario guardado en la base de datos ejecuta 
+JavaScript para cada visitante que lo ve. Este es un caso 
+de:
+a) Reflected XSS · b) DOM-based XSS · c) Stored XSS, 
+el más peligroso porque afecta a todos sin requerir clic 
+especial · d) Blind XSS
+3. Cambiar el parámetro id=1042 a id=1043 en una 
+URL y ver el perfil de otro usuario es un caso de:
+a) SQL Injection · b) CSRF · c) IDOR, un tipo de Broken 
+Access Control · d) Session Hijacking
+4. El header Content-Security-Policy: 
+default-src 'self' sirve principalmente para:
+a) Cifrar el tráfico · b) Evitar la carga en iframes · c) 
+Restringir qué scripts puede ejecutar el navegador, 
+mitigando XSS · d) Proteger cookies de JavaScript
+
+5. El Credential Stuffing es efectivo a pesar del hashing de 
+contraseñas porque:
+a) Revierte los hashes con computación cuántica · b) Usa 
+credenciales reales expuestas en brechas anteriores, 
+aprovechando la reutilización de contraseñas entre 
+servicios · c) MD5 es fácil de revertir · d) Hackea 
+directamente los servidores de hashes
+Respuestas: 1-c · 2-c · 3-c · 4-c · 5-b
+
+CAPÍTULO 10
+Contraseñas y Autenticación
+Hashing, gestores de contraseñas y el futuro sin 
+contraseñas
+El sistema de contraseñas, inventado en 1961 para un 
+entorno de unos pocos usuarios compartiendo una 
+computadora, nunca fue diseñado para escalar a miles de 
+millones de cuentas ni para resistir adversarios 
+automatizados capaces de probar miles de millones de 
+combinaciones por segundo. El 81% de las brechas de 
+datos involucran contraseñas débiles, robadas o 
+reutilizadas.
+Cómo se almacenan las contraseñas: hashing
+Un hash criptográfico transforma cualquier input en un 
+output de tamaño fijo de forma irreversible: el servidor 
+nunca guarda la contraseña, solo su hash, y compara 
+hashes en cada intento de login.
+MD5, diseñado para integridad de archivos y no para 
+contraseñas, es extremadamente rápido de calcular —lo 
+que en este contexto significa extremadamente fácil de 
+atacar por fuerza bruta con hardware moderno—. bcrypt, 
+diseñado específicamente para contraseñas, incluye un 
+factor de costo ajustable que ralentiza deliberadamente 
+cada cálculo. Argon2, el estándar actual, requiere además 
+grandes cantidades de memoria RAM, dificultando aún 
+más los ataques con hardware especializado.
+
+El salt —un valor aleatorio único por usuario, combinado 
+con la contraseña antes de hashear— evita que contraseñas 
+idénticas produzcan el mismo hash, neutralizando las 
+llamadas rainbow tables.
+Ataques a contraseñas
+El ataque de diccionario prueba contraseñas de listas 
+ordenadas por probabilidad (la wordlist rockyou.txt, con 
+14 millones de contraseñas reales filtradas, es la más usada 
+en entornos de práctica). La fuerza bruta prueba 
+sistemáticamente todas las combinaciones posibles. 
+Hashcat y John the Ripper son las herramientas estándar 
+para automatizar ambos enfoques:
+hashcat -m 0 -a 0 hashes.txt 
+/usr/share/wordlists/rockyou.txt # 
+diccionario contra MD5
+hashcat -m 0 hashes.txt --show 
+# ver resultados
+La diferencia de velocidad entre algoritmos es abismal: 
+una GPU moderna prueba miles de millones de hashes 
+MD5 por segundo, frente a apenas unos quince mil hashes 
+bcrypt por segundo —una diferencia de varios órdenes de 
+magnitud que hace que una misma contraseña pueda 
+crackearse en segundos con MD5 y resultar prácticamente 
+inviable con bcrypt o Argon2—.
+Entropía: la medida real de fortaleza
+La entropía mide en bits cuánta aleatoriedad tiene una 
+contraseña. Una passphrase de varias palabras aleatorias 
+(correct horse battery staple) puede tener 
+
+mayor entropía —y ser más fácil de recordar— que una 
+contraseña corta con símbolos forzados (P@$$w0rd!).
+Gestores de contraseñas
+Un gestor de contraseñas genera contraseñas 
+completamente aleatorias y únicas para cada cuenta, las 
+almacena cifradas con una contraseña maestra, y las 
+autocompleta cuando se necesitan. Bitwarden (código 
+abierto, con sincronización en nube) y KeePassXC
+(almacenamiento completamente local) son las opciones 
+de referencia. Sus funciones de auditoría (Vault Health 
+Report) detectan automáticamente contraseñas débiles, 
+reutilizadas o presentes en brechas conocidas.
+MFA (autenticación multifactor)
+Combina algo que se sabe (contraseña), algo que se tiene 
+(teléfono con app TOTP o llave física) y algo que se es 
+(huella digital, reconocimiento facial). El TOTP genera 
+códigos de seis dígitos que cambian cada 30 segundos. El 
+MFA por SMS es el más débil de todos: vulnerable al SIM 
+Swapping, donde el atacante convence a la operadora 
+telefónica de transferir el número de la víctima a una SIM 
+propia, interceptando así todos los códigos de verificación.
+Passkeys: el futuro sin contraseñas
+Estándar desarrollado por la FIDO Alliance que reemplaza 
+contraseñas con un par de claves criptográficas: la clave 
+privada nunca sale del dispositivo del usuario, y la 
+autenticación consiste en firmar un desafío del servidor de 
+forma que verifica criptográficamente el dominio correcto 
+
+antes de responder. Esto hace a los passkeys 
+completamente resistentes al phishing, algo que ningún 
+esquema basado en contraseñas o incluso TOTP puede 
+garantizar.
+▸ Ejercicio 10.1 — Comparativa de velocidad de 
+crackeo
+Generá el hash MD5 y el hash bcrypt de la misma 
+contraseña débil. Intentá crackear ambos con la misma 
+wordlist y compará el tiempo que toma cada uno.
+❖ Lectura estratégica: El Arte de la Invisibilidad 
+— Kevin Mitnick
+"Tu contraseña no es lo que protege tu cuenta. Es lo único 
+que protege tu cuenta. Y ese es el problema."
+La dependencia de un único factor de autenticación es el 
+fallo arquitectónico más grande de la seguridad digital 
+contemporánea; el MFA y los passkeys no son un refuerzo 
+opcional, son la corrección de ese fallo.
+Cuestionario del Capítulo 10
+1. Una empresa almacena contraseñas con MD5 sin salt. 
+Los dos problemas principales son:
+a) MD5 es lento y no soporta símbolos · b) MD5 es 
+extremadamente rápido de atacar por fuerza bruta, y 
+sin salt, contraseñas iguales generan hashes idénticos, 
+haciendo viables las rainbow tables · c) MD5 no admite 
+contraseñas cortas · d) Es inseguro solo con contraseñas 
+muy cortas
+
+2. Un atacante realiza SIM Swapping contra una víctima 
+que usa MFA por SMS. ¿Qué alternativa lo hubiera 
+prevenido?
+a) Contraseñas más largas · b) Usar TOTP o una llave de 
+seguridad física en lugar de SMS · c) Activar captcha en 
+el login · d) Usar teclado virtual
+3. ¿Por qué una passphrase de varias palabras puede tener 
+mayor entropía que una contraseña corta con símbolos?
+a) Los espacios confunden a los atacantes · b) La entropía 
+depende de la longitud multiplicada por el logaritmo 
+del conjunto de caracteres, y una passphrase larga 
+gana en ese cálculo · c) Las palabras del diccionario son 
+más difíciles de adivinar · d) No es cierto
+4. La ventaja principal de los passkeys frente al MFA 
+tradicional es:
+a) Son más rápidos de usar · b) No requieren teléfono · c) 
+Son resistentes al phishing porque la clave privada 
+verifica criptográficamente el dominio antes de firmar
+· d) Funcionan sin internet
+5. Crackear un hash bcrypt con una GPU de gama alta:
+a) Toma segundos, como MD5 · b) Puede tomar desde 
+horas hasta años, porque bcrypt está diseñado para ser 
+deliberadamente lento · c) Es imposible con cualquier 
+herramienta · d) Toma el mismo tiempo que SHA-256
+Respuestas: 1-b · 2-b · 3-b · 4-c · 5-b
+
+CAPÍTULO 11
+Ingeniería Social e Inteligencia Artificial
+Phishing, deepfakes y manipulación psicológica
+El 91% de los ciberataques exitosos comienzan con alguna 
+forma de ingeniería social: manipulación psicológica para 
+obtener información o inducir acciones no autorizadas. No 
+explota vulnerabilidades técnicas, sino atajos cognitivos 
+humanos: confianza, miedo, urgencia y autoridad.
+Los seis principios de Cialdini
+El psicólogo Robert Cialdini sistematizó en 1984 los seis 
+principios de persuasión que la ingeniería social explota 
+sistemáticamente:
+Autoridad: seguir instrucciones de una figura de 
+autoridad percibida sin cuestionarla —un email que imita 
+a la perfección a un banco real—.
+Urgencia y escasez: la presión temporal desactiva el 
+pensamiento crítico —"tu cuenta será bloqueada en 24 
+horas"—.
+Reciprocidad: la obligación social de devolver un favor 
+recibido, aunque sea pequeño y no solicitado.
+Prueba social: la tendencia a hacer algo porque "todos lo 
+están haciendo".
+Agrado: la mayor disposición a acceder a pedidos de 
+personas que generan simpatía, base de los romance 
+scams.
+
+Compromiso y consistencia: ceder ante pedidos 
+pequeños genera presión psicológica para mantener 
+consistencia ante pedidos progresivamente mayores.
+Phishing, vishing y smishing
+El phishing por email suplanta entidades confiables. El 
+spear phishing lo personaliza con datos obtenidos por 
+OSINT; el whaling apunta específicamente a ejecutivos; 
+el BEC (Business Email Compromise) compromete o 
+suplanta el correo de un directivo para ordenar 
+transferencias fraudulentas —causando pérdidas de miles 
+de millones de dólares anuales—. Las señales de alerta 
+más confiables: el dominio real del remitente (no el 
+nombre visible), la urgencia artificial, y un botón cuya 
+URL real —visible al pasar el cursor sin hacer clic— no 
+coincide con el dominio oficial.
+El vishing aplica los mismos principios por llamada 
+telefónica; el smishing, por SMS. Ningún banco pide el 
+código de seguridad de una tarjeta por teléfono: esa es la 
+señal de alerta más inequívoca en cualquier llamada de 
+"verificación".
+Pretexting
+Consiste en construir una historia ficticia elaborada, 
+sostenida con investigación OSINT previa, para obtener 
+acceso o información. Un atacante que menciona el 
+nombre real de un excompañero de trabajo obtenido en 
+LinkedIn genera una credibilidad que ninguna alerta 
+técnica puede detectar por sí sola: la defensa está en el 
+
+procedimiento organizacional, no en la vigilancia 
+individual.
+Deepfakes y voice cloning
+La tecnología de voice cloning replica cualquier voz 
+humana con apenas 10 a 30 segundos de audio de muestra 
+—fácilmente obtenibles de un video público en redes 
+sociales—. El fraude conocido como "hijo en apuros" usa 
+una voz clonada de un familiar para pedir dinero urgente a 
+sus padres, con casos documentados en múltiples países. 
+Los deepfakes de video en tiempo real ya han sido usados 
+para autorizar transferencias millonarias en videollamadas 
+corporativas simuladas con la apariencia de ejecutivos 
+reales.
+La defensa tecnológica contra deepfakes es limitada 
+porque la tecnología mejora constantemente; la defensa 
+real y duradera es procedimental: verificar siempre por 
+un canal alternativo antes de actuar sobre cualquier 
+pedido inusual, sin importar cuán convincente parezca el 
+medio por el que llegó.
+El framework STOP
+Cuatro preguntas antes de actuar sobre cualquier pedido 
+inesperado:
+S — ¿Quién me contactó? ¿Lo inicié yo o me contactaron 
+a mí?
+T — ¿Cuánto tiempo tengo? La urgencia artificial es en sí 
+misma la alerta.
+
+O — ¿Qué me están pidiendo? ¿Tiene sentido pedirlo de 
+esta forma?
+P — ¿Puedo verificar por un canal diferente antes de 
+actuar?
+La verificación por canal alternativo —llamar al número 
+oficial conocido, no al que aparece en el mensaje 
+sospechoso— neutraliza la gran mayoría de estos ataques.
+▸ Ejercicio 11.1 — Análisis de phishing real
+Analizá un ejemplo de email de phishing documentado en 
+un repositorio público. Identificá qué entidad suplanta, qué 
+principios de Cialdini utiliza, y qué señales técnicas lo 
+delatan.
+❖ Lectura estratégica: El Príncipe — la 
+manipulación como estrategia de poder
+"Los hombres son tan simples y están tan sometidos a las 
+necesidades presentes que aquel que engaña encontrará 
+siempre a alguien que se deje engañar."
+Quinientos años después de escrita, esta observación sigue 
+siendo el mejor argumento posible a favor de la educación 
+en ingeniería social: el engaño sofisticado explota 
+mecanismos cognitivos que no se pueden desactivar por 
+voluntad. Solo el conocimiento de la técnica permite 
+reconocerla a tiempo.
+Cuestionario del Capítulo 11
+1. Una llamada de "soporte bancario" con datos personales 
+reales de la víctima pide el CVV de su tarjeta. Los 
+principios usados y la acción correcta son:
+
+a) Solo urgencia; dar el dato si la transacción parece real · 
+b) Autoridad y urgencia combinadas; colgar y llamar 
+al número oficial del dorso de la tarjeta, porque ningún 
+banco pide el CVV por teléfono · c) Es probablemente 
+legítimo por tener datos reales · d) Pedir confirmación por 
+email primero
+2. Un email urgente y "confidencial" pide una 
+transferencia desde la cuenta oficial de un directivo. La 
+acción correcta es:
+a) Rechazarlo por el monto · b) Verificar 
+telefónicamente con el directivo por un canal ya 
+conocido, independientemente de que el email parezca 
+legítimo · c) Autorizarlo porque la cuenta es oficial · d) 
+Pedir aprobación de otro directivo por email
+3. Un video de videollamada muestra a un familiar 
+pidiendo dinero urgente. El riesgo y la verificación 
+correcta son:
+a) Es legítimo si se reconoce la voz y el rostro · b) Puede 
+ser un deepfake; verificar llamando al número 
+conocido del familiar o preguntando algo que solo él 
+sabría · c) Los deepfakes en tiempo real no existen aún · 
+d) Pedirle que mueva la cabeza (ya no es una prueba 
+confiable)
+4. El principio de "compromiso y consistencia" funciona 
+en ingeniería social porque:
+a) La víctima se siente comprometida a proteger sus datos 
+· b) El atacante mantiene una historia consistente · c) Un 
+pequeño compromiso inicial genera presión 
+psicológica para mantener consistencia ante pedidos 
+
+progresivamente mayores · d) La víctima reconoce la 
+consistencia como legitimidad
+5. La medida con mayor impacto demostrado para reducir 
+la tasa de clics en phishing corporativo es:
+a) Un filtro de spam más sofisticado · b) Cambiar 
+contraseñas cada 30 días · c) Simulaciones de phishing 
+periódicas con capacitación inmediata a quienes hacen 
+clic · d) Bloquear redes sociales en la red corporativa
+Respuestas: 1-b · 2-b · 3-b · 4-c · 5-c
+
+CAPÍTULO 12
+Ética, Legal y Carrera
+Marco legal, Bug Bounty y rutas profesionales
+Todo el conocimiento técnico desarrollado en los capítulos 
+anteriores es, técnicamente, indistinguible del que posee 
+un cibercriminal sofisticado. La diferencia nunca estuvo 
+en el conocimiento. Está en el permiso, la intención y la 
+elección de qué hacer con ese conocimiento. Este capítulo 
+final cierra el manual con el marco que sostiene esa 
+elección: qué dice la ley, cómo convertir la habilidad en 
+una carrera legítima, y qué caminos concretos existen.
+El marco legal
+El principio universal en prácticamente toda jurisdicción 
+hispanohablante: el acceso no autorizado a un sistema 
+informático es delito, independientemente de si se 
+causó daño o se sustrajo información. Argentina (Ley 
+26.388), México (Código Penal Federal, Art. 211 bis), 
+España (Art. 197 bis del Código Penal, más el marco del 
+RGPD europeo), Colombia (Ley 1273 de 2009) y Chile 
+(Ley 21.459) tipifican el acceso ilegítimo con penas que 
+van de meses a varios años de prisión. El Convenio de 
+Budapest sobre Ciberdelincuencia (2001) es el tratado 
+internacional de referencia que la mayoría de estas 
+legislaciones adoptó o usó como modelo.
+Antes de tocar cualquier sistema que no sea propio, es 
+indispensable contar con un documento de autorización 
+formal —conocido en la industria como Rules of 
+
+Engagement— que especifique quién autoriza, el alcance 
+exacto de los sistemas cubiertos, el tipo de pruebas 
+permitidas, el período de validez y una cláusula de 
+confidencialidad.
+Responsible Disclosure
+El proceso correcto ante el hallazgo de una vulnerabilidad 
+real: documentar lo mínimo necesario para probarla sin 
+explotarla más allá de lo indispensable, contactar al 
+responsable por el canal oficial de seguridad (muchas 
+organizaciones publican un archivo security.txt en 
+su dominio con estas instrucciones), dar un plazo 
+razonable —el estándar de la industria son 90 días— para 
+que se corrija, y solo considerar divulgación pública 
+responsable si no hubo respuesta en ese plazo.
+Bug Bounty como carrera
+Los programas de Bug Bounty institucionalizan este 
+proceso: empresas pagan a investigadores independientes 
+por reportar vulnerabilidades de forma responsable, a 
+través de plataformas como HackerOne o Bugcrowd. Los 
+pagos van desde montos modestos hasta cifras de seis 
+dígitos por vulnerabilidades críticas en sistemas de alta 
+prioridad. Es, sin embargo, una actividad de mérito puro y 
+alta competencia: el valor real para quien empieza no suele 
+ser el ingreso inmediato, sino la experiencia, el portafolio 
+y la reputación que abren puertas posteriores.
+Certificaciones profesionales
+
+Para quienes se inician: CompTIA Security+ (la 
+certificación de entrada más reconocida globalmente) y 
+eJPT (100% práctica, orientada a pentesting). Para nivel 
+intermedio-avanzado: OSCP (Offensive Security 
+Certified Professional), examen de 24 horas 
+comprometiendo máquinas reales sin preguntas de opción 
+múltiple, considerada el estándar de excelencia de la 
+industria en pentesting práctico. Para roles de gestión: 
+CISSP, que requiere experiencia laboral verificable.
+Roles profesionales en la industria
+La ciberseguridad no es un único trabajo, sino un 
+ecosistema de especializaciones: Pentester (ataca 
+sistemas con permiso), SOC Analyst (monitorea alertas 
+en tiempo real), Incident Responder (gestiona la crisis 
+cuando el ataque ya ocurrió), Digital Forensics Analyst
+(investiga evidencia para casos legales), Red Team 
+Operator (simula adversarios sofisticados completos), 
+Security Engineer (construye herramientas y sistemas de 
+defensa) y CISO (lidera la estrategia de seguridad de una 
+organización completa), entre otros.
+Construir un portafolio profesional
+Lo que más distingue a un candidato junior en un proceso 
+de selección no es la lista de certificaciones, sino un 
+portafolio demostrable: informes de reconocimiento 
+OSINT, análisis de malware documentados, reportes de 
+pentesting con hallazgos reales en entornos de práctica, e 
+informes de respuesta a incidentes bien estructurados. 
+Publicado de forma ordenada —por ejemplo, en un 
+
+repositorio público— dice más sobre la capacidad real de 
+una persona que cualquier certificado por sí solo.
+❖ Lectura estratégica: La Ética del Hacker — el 
+manifiesto final
+Pekka Himanen identificó siete tesis centrales de la ética 
+hacker: trabajar con pasión antes que por obligación; 
+entender el dinero como consecuencia y no como objetivo; 
+valorar la colaboración abierta sobre la competencia 
+cerrada; sostener la transparencia y el acceso libre a la 
+información; usar las habilidades técnicas para resolver 
+problemas que importan socialmente; crear con propósito; 
+y asumir que el conocimiento técnico conlleva una 
+responsabilidad social ineludible.
+"Para el hacker, la pregunta no es cómo gano dinero, sino 
+cómo puedo crear algo significativo, compartirlo con 
+otros, y resolver un problema que valga la pena resolver."
+Ese espíritu —no la acumulación de comandos 
+memorizados— es lo que este manual intentó transmitir 
+desde su primera página.
+Cuestionario del Capítulo 12
+1. ¿Cuál es el elemento más importante que siempre debe 
+existir antes de realizar una prueba de seguridad en un 
+sistema ajeno?
+a) Tener las herramientas más actualizadas · b) Una 
+autorización explícita y documentada, firmada por 
+alguien con autoridad real para otorgarla · c) Avisar 
+
+informalmente por email · d) Que el sistema tenga 
+vulnerabilidades obvias
+2. Se encuentra una vulnerabilidad crítica en la aplicación 
+de un banco durante un uso normal, sin ataque deliberado. 
+El proceso correcto es:
+a) Publicarlo de inmediato en redes · b) Explotarla más 
+para confirmar el alcance · c) Documentar lo mínimo 
+necesario, reportarlo por el canal oficial y dar un plazo 
+razonable antes de cualquier divulgación pública · d) 
+Ignorarlo por no ser un hallazgo intencional
+3. La certificación OSCP es especialmente respetada 
+porque:
+a) Es la más económica del mercado · b) Su examen exige 
+comprometer máquinas reales durante 24 horas, sin 
+preguntas de opción múltiple, demostrando habilidad 
+práctica real · c) Se obtiene sin experiencia previa en una 
+semana · d) Es obligatoria por ley en todos los países
+4. Para un reclutador junior, ¿qué elemento tiene mayor 
+valor en un candidato?
+a) Una lista de certificaciones sin evidencia práctica · b) 
+Reportes técnicos reales y bien estructurados 
+producidos en laboratorios legales · c) Un currículum 
+con muchas palabras clave · d) Seguidores en redes 
+sociales de tecnología
+5. Según la ética hacker de Himanen, la diferencia 
+fundamental entre la ética del trabajo tradicional y la ética 
+hacker es:
+
+a) La ética hacker no valora el esfuerzo · b) La tradicional 
+prioriza el deber y la obligación; la hacker prioriza la 
+pasión, la creatividad y el conocimiento compartido · 
+c) No hay diferencia real · d) La ética hacker solo aplica a 
+programadores de software libre
+Respuestas: 1-b · 2-c · 3-b · 4-b · 5-b
+
+GLOSARIO GENERAL
+Términos técnicos del manual completo, ordenados 
+alfabéticamente.
+Acceso no autorizado: delito tipificado en la mayoría de 
+las legislaciones, independiente de si causa daño.
+AES (Advanced Encryption Standard): estándar global 
+de cifrado simétrico, especialmente en su versión de 256 
+bits.
+ANY.RUN: sandbox interactiva online para análisis 
+dinámico de malware.
+Argon2: algoritmo de hashing de contraseñas actual, 
+resistente a ataques con GPU por su alto uso de memoria 
+RAM.
+Autopsy: plataforma de análisis forense de disco de 
+código abierto con interfaz gráfica.
+Banner grabbing: técnica de reconocimiento que captura 
+el texto de bienvenida de un servicio para identificar 
+software y versión.
+Bcrypt: algoritmo de hashing diseñado específicamente 
+para contraseñas, con factor de costo ajustable.
+BEC (Business Email Compromise): compromiso o 
+suplantación del email de un ejecutivo para autorizar 
+transferencias fraudulentas.
+Beaconing: patrón de comunicación donde el malware se 
+contacta con su servidor C2 a intervalos regulares y 
+predecibles.
+
+Bitwarden: gestor de contraseñas de código abierto con 
+sincronización en la nube.
+Black Hat: cibercriminal que actúa sin autorización con 
+intención de daño.
+Botnet: red de dispositivos infectados controlados 
+remotamente por un atacante.
+Broken Access Control: fallo donde usuarios acceden a 
+funcionalidades o datos que no deberían.
+Bug Bounty: programa donde empresas pagan a 
+investigadores por reportar vulnerabilidades de forma 
+responsable.
+Burp Suite: plataforma de testing de seguridad web que 
+actúa como proxy interceptando tráfico HTTP.
+Cadena de custodia: registro documentado e 
+ininterrumpido de quién tuvo una evidencia y qué hizo con 
+ella.
+Canarytoken: token digital que notifica cuando es 
+accedido, usado para detectar intrusos.
+Certificado digital: documento electrónico que vincula 
+una clave pública a una identidad, firmado por una CA.
+CISSP: certificación orientada a gestión y arquitectura de 
+seguridad, requiere experiencia laboral verificable.
+Clave privada / Clave pública: par de claves del cifrado 
+asimétrico; la privada nunca se comparte, la pública sí.
+CompTIA Security+: certificación de entrada en 
+ciberseguridad, ampliamente reconocida.
+
+Convenio de Budapest: primer tratado internacional 
+sobre ciberdelincuencia.
+Credential Stuffing: uso de credenciales de brechas 
+previas para acceder a otros servicios, aprovechando la 
+reutilización.
+CSRF (Cross-Site Request Forgery): ataque que fuerza 
+al navegador autenticado de una víctima a ejecutar 
+acciones no deseadas.
+Deepfake: contenido audiovisual generado o manipulado 
+con IA para suplantar la apariencia o voz de una persona.
+DNSDumpster: herramienta web para enumeración de 
+subdominios y mapeo de infraestructura DNS.
+Dropper: malware cuya única función es descargar e 
+instalar otro malware más sofisticado.
+EDR (Endpoint Detection and Response): solución de 
+seguridad que detecta comportamiento anómalo más allá 
+de firmas conocidas.
+Entropía: medida matemática, en bits, de la aleatoriedad 
+y resistencia de una contraseña.
+Exiftool: herramienta de línea de comandos para leer y 
+eliminar metadatos de archivos.
+Fileless malware: malware que opera exclusivamente en 
+memoria RAM sin escribir archivos en disco.
+Firewall: sistema que examina tráfico de red y decide si 
+lo permite según reglas definidas.
+
+Firma digital: uso del cifrado asimétrico para probar 
+autoría e integridad de un documento.
+Google Dorking: uso de operadores avanzados de 
+búsqueda para encontrar información específica o 
+expuesta.
+GPG / GnuPG: implementación de código abierto del 
+estándar PGP de cifrado.
+Grey Hat: quien opera sin permiso pero sin intención 
+clara de daño; igualmente ilegal.
+Hash criptográfico: función matemática de una sola vía 
+que transforma datos en un valor de tamaño fijo.
+Hashcat: herramienta de crackeo de hashes que explota 
+GPU para máxima velocidad.
+Have I Been Pwned: servicio que verifica si un email 
+aparece en bases de datos de brechas documentadas.
+Honeypot: sistema o servicio falso diseñado para atraer 
+atacantes y registrar sus acciones.
+HTTPS: versión cifrada de HTTP mediante TLS.
+IDOR (Insecure Direct Object Reference): acceso a 
+recursos de otros usuarios manipulando identificadores en 
+URLs.
+IDS (Intrusion Detection System): sistema que 
+monitorea tráfico y genera alertas ante comportamiento 
+sospechoso.
+Ingeniería social: manipulación psicológica para obtener 
+información o inducir acciones no autorizadas.
+
+IPS (Intrusion Prevention System): IDS que además 
+bloquea automáticamente el tráfico malicioso detectado.
+John the Ripper: herramienta clásica de crackeo de 
+contraseñas multiplataforma.
+Kali Linux: distribución Linux orientada a seguridad 
+informática, con más de 600 herramientas preinstaladas.
+Keylogger: tipo de spyware que registra todas las teclas 
+presionadas por el usuario.
+Kill Chain: modelo de siete fases que describe la 
+secuencia típica de un ciberataque.
+MACB Timestamps: las cuatro marcas temporales de un 
+archivo: Modified, Accessed, Changed, Birth.
+Malware: software diseñado para infiltrarse, dañar o 
+robar información sin consentimiento.
+MD5: algoritmo de hash obsoleto e inseguro para 
+almacenamiento de contraseñas.
+Metadatos: información incrustada en archivos digitales 
+sobre su creación y propiedades.
+MFA (Multi-Factor Authentication): autenticación que 
+combina múltiples factores independientes de 
+verificación.
+NAT: proceso mediante el cual un router traduce 
+direcciones IP privadas a públicas y viceversa.
+NIDS / HIDS: IDS que monitorea toda la red (NIDS) o un 
+sistema individual (HIDS).
+
+NIST SP 800-61: marco estándar de respuesta a 
+incidentes de seguridad.
+OSCP: certificación de pentesting práctico considerada el 
+estándar de excelencia de la industria.
+OSINT (Open Source Intelligence): recolección de
+información usando exclusivamente fuentes públicas y 
+legales.
+OWASP: Open Web Application Security Project, 
+organización que publica estándares de seguridad web.
+Passkey: estándar FIDO2/WebAuthn que reemplaza 
+contraseñas con criptografía de clave pública.
+Payload: carga útil de un malware; la acción dañina que 
+ejecuta una vez activo.
+Perfect Forward Secrecy: propiedad de TLS donde cada 
+sesión usa una clave diferente, protegiendo sesiones 
+pasadas.
+Persistencia: técnica mediante la cual el malware asegura 
+su supervivencia ante reinicios del sistema.
+PGP (Pretty Good Privacy): estándar de cifrado para 
+emails y archivos.
+Phishing: intento de engaño por email suplantando una 
+entidad confiable para robar datos o credenciales.
+PKI (Public Key Infrastructure): sistema de certificados 
+digitales y autoridades certificadoras que sostiene la 
+confianza en HTTPS.
+
+Pretexting: creación de una historia ficticia elaborada 
+para obtener información o acceso.
+Prefetch: archivos de Windows que registran qué 
+ejecutables corrieron y cuándo.
+Prepared Statement: consulta SQL parametrizada que 
+separa código de datos, eliminando el riesgo de inyección.
+RaaS (Ransomware as a Service): modelo de negocio 
+criminal donde grupos venden ransomware como servicio.
+Ransomware: malware que cifra archivos de la víctima y 
+exige un rescate económico para restaurarlos.
+RAT (Remote Access Trojan): troyano que da al 
+atacante control remoto completo del sistema infectado.
+Reconocimiento activo / pasivo: obtención de 
+información interactuando directamente con el objetivo 
+(activo) o sin hacerlo (pasivo).
+Responsible Disclosure: proceso de reportar 
+vulnerabilidades de forma privada antes de divulgación 
+pública.
+RSA / ECC: algoritmos de cifrado asimétrico; ECC es 
+más eficiente con claves más pequeñas.
+Rootkit: malware que opera a nivel del kernel para 
+ocultarse del sistema operativo y las herramientas de 
+seguridad.
+Rules of Engagement (RoE): documento que define 
+alcance, límites y autorización formal de una prueba de 
+seguridad.
+
+Salt: valor aleatorio único añadido a cada contraseña antes 
+de hashear.
+Scope: los sistemas, IPs o dominios específicamente 
+autorizados para evaluar en un pentest.
+Script Kiddie: persona que usa herramientas de hacking 
+sin entender su funcionamiento.
+security.txt: archivo estándar donde las organizaciones 
+publican su política de contacto para reportes de 
+seguridad.
+Shodan: motor de búsqueda de dispositivos conectados a 
+internet, indexa banners e información de servicios.
+SIEM (Security Information and Event Management):
+plataforma que centraliza y correlaciona logs de múltiples 
+fuentes.
+SIM Swapping: ataque donde el atacante transfiere el 
+número de teléfono de la víctima a su propia SIM.
+Smishing: phishing por mensaje de texto SMS.
+Sniffer / Wireshark: herramienta de análisis de tráfico de 
+red de código abierto.
+Spear phishing: phishing altamente personalizado 
+dirigido a una persona específica usando información de 
+OSINT.
+Spyware: malware que recolecta información del usuario 
+en secreto y la envía a un tercero.
+SQL Injection (SQLi): vulnerabilidad donde el input del 
+usuario es ejecutado como código SQL en la base de datos.
+
+Stalkerware: software de espionaje instalado sin 
+consentimiento, usado para vigilancia y acoso.
+Superficie de ataque: conjunto de puntos expuestos de un 
+sistema donde un atacante podría intentar ingresar.
+Supply chain attack: ataque que compromete un eslabón 
+de la cadena de suministro de software.
+TCP / UDP: protocolos de transporte; TCP garantiza 
+entrega y orden, UDP prioriza velocidad.
+Three-Way Handshake: proceso de tres pasos (SYN / 
+SYN-ACK / ACK) para establecer una conexión TCP.
+Timeline forense: secuencia cronológica de todos los 
+eventos relevantes de un incidente.
+Timestomping: manipulación maliciosa de los 
+timestamps de un archivo para confundir investigaciones.
+TLS (Transport Layer Security): protocolo 
+criptográfico que cifra las comunicaciones en la capa de 
+aplicación.
+Tor (The Onion Router): red de anonimato que enruta el 
+tráfico a través de tres nodos cifrados.
+TOTP (Time-based One-Time Password): código 
+temporal generado por una app de autenticación.
+Troyano: malware disfrazado de software legítimo que el 
+usuario instala voluntariamente.
+VirusTotal: plataforma que analiza archivos y URLs con 
+múltiples motores antivirus simultáneamente.
+Vishing: phishing por llamada telefónica de voz.
+
+Voice cloning: tecnología de IA que replica la voz de una 
+persona con pocos segundos de audio de muestra.
+Volatility: framework de código abierto para análisis 
+forense de volcados de memoria RAM.
+VPN (Virtual Private Network): túnel cifrado entre un 
+dispositivo y un servidor remoto.
+Whaling: spear phishing dirigido específicamente a 
+ejecutivos de alto nivel.
+White Hat: hacker ético que busca fallas de seguridad con 
+permiso para corregirlas.
+Whois: protocolo y base de datos pública con información 
+de registro de dominios e IPs.
+WireGuard: protocolo VPN moderno, rápido y con 
+código base mínimo.
+XSS (Cross-Site Scripting): vulnerabilidad donde se 
+inyecta JavaScript que se ejecuta en el navegador de otras 
+víctimas.
+Zero-day: vulnerabilidad desconocida para el fabricante 
+del software, sin parche disponible.
+
+APÉNDICE
+Herramientas y Software Mencionados 
+en este Manual
+Listado de referencia rápida. La mayoría son de código 
+abierto y gratuitas.
+Herramienta Función principal Capítulo
+TryHackMe / 
+HackTheBox / 
+picoCTF
+Plataformas de 
+práctica legal 1, 2
+PowerShell / Bash / 
+zsh Shells de terminal 2
+VirtualBox / WSL2 Virtualización para 
+laboratorio 2
+Kali Linux
+Distribución 
+orientada a 
+seguridad
+2
+Wireshark Análisis de tráfico 
+de red 3, 6
+Whois / who.is Consulta de registro 
+de dominios 4
+DNSDumpster Enumeración de 
+subdominios 4
+Shodan
+Buscador de 
+dispositivos 
+conectados
+4
+Exiftool
+Lectura y 
+eliminación de 
+metadatos
+4
+Have I Been Pwned Verificación de 
+brechas de datos 4
+Wayback Machine Archivo histórico de 
+sitios web 4
+
+VirusTotal
+Análisis de archivos 
+y URLs 
+sospechosas
+5
+ANY.RUN Sandbox de análisis 
+de malware 5
+Snort
+Sistema de 
+detección de 
+intrusiones
+6
+Canarytokens Generación de 
+honeypots simples 6
+Autopsy Análisis forense de 
+disco 7
+Volatility Análisis forense de 
+memoria RAM 7
+log2timeline / Plaso Construcción de 
+timelines forenses 7
+GPG / GnuPG Cifrado y firma de 
+archivos y mensajes 8
+OpenSSL
+Cifrado simétrico y 
+gestión de 
+certificados
+8
+WireGuard / 
+OpenVPN Protocolos VPN 8
+Tor Browser Navegación 
+anónima en capas 8
+Signal / ProtonMail
+Comunicación 
+cifrada de extremo a 
+extremo
+8
+DVWA / WebGoat
+Aplicaciones web 
+vulnerables de 
+práctica
+9
+Burp Suite
+Proxy de 
+interceptación para 
+testing web
+9
+Nikto / Gobuster / 
+SQLMap
+Escaneo y 
+explotación 
+automatizada web
+9
+
+PortSwigger Web 
+Security Academy
+Laboratorios 
+interactivos de 
+seguridad web
+9
+Hashcat / John the 
+Ripper
+Crackeo de hashes 
+de contraseñas 10
+Bitwarden / 
+KeePassXC
+Gestores de 
+contraseñas 10
+HackerOne / 
+Bugcrowd
+Plataformas de Bug 
+Bounty 12
+
+EPÍLOGO
+Llegaste al final de este manual. Eso significa que 
+atravesaste doce capítulos que van desde abrir una 
+terminal por primera vez hasta reconstruir la historia 
+completa de un ataque informático usando evidencia 
+forense, y desde cifrar un mensaje con criptografía real 
+hasta reconocer un deepfake generado por inteligencia 
+artificial.
+El conocimiento que ahora tenés es poderoso. Es, 
+técnicamente, el mismo conocimiento que podría usar 
+alguien con intenciones muy distintas a las tuyas.
+Ese hecho no debería asustarte. Debería recordarte por qué 
+elegiste este camino y no otro.
+En algún momento de tu vida profesional o personal vas a 
+estar frente a una decisión que ningún capítulo de este libro 
+puede tomar por vos: usar lo que sabés para proteger o para 
+dañar, para construir o para destruir, para ayudar a alguien 
+que no sabe defenderse o para aprovecharte de esa misma 
+ignorancia.
+Este manual apostó, desde la primera página, a que ibas a 
+elegir bien.
+Andá. El mundo digital necesita más gente que entienda 
+cómo funciona de verdad, y que decida usar ese 
+entendimiento para hacerlo un poco más seguro para los 
+demás.
+— El equipo de Cyber Academy

@@ -41,8 +41,6 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
 .row{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-bottom:14px}
 .check{display:flex;gap:10px;align-items:flex-start;font-size:.85rem;color:#c9c6d6;margin-top:4px}
 .check input{margin-top:4px;accent-color:var(--primary);width:16px;height:16px}
-.check span{flex:1;min-width:0}
-.check a{color:var(--orange);text-decoration:underline}
 .perk{margin-top:14px;padding:14px 16px;border-radius:12px;border:1px solid rgba(112,64,204,.35);background:rgba(112,64,204,.12);font-size:.85rem;color:var(--muted)}
 .perk b{color:var(--text)}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--orange);color:#fff;font:inherit;font-weight:700;border:0;border-radius:12px;padding:14px 26px;cursor:pointer;box-shadow:0 8px 28px rgba(255,122,51,.28);transition:all .3s ease}
@@ -79,11 +77,6 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
 @media(max-width:860px){.grid{grid-template-columns:1fr}.summary{position:static;order:-1}.cards2,.row{grid-template-columns:1fr}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
-<link rel="icon" href="favicon.ico" sizes="any">
-<link rel="icon" type="image/svg+xml" href="favicon.svg">
-<link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png">
-<link rel="apple-touch-icon" href="apple-touch-icon.png">
 </head>
 <body>
 
@@ -124,7 +117,7 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
           <div><label for="nick">Nombre o nick</label><input type="text" id="nick" name="nick" placeholder="Tu nombre de Forjador" autocomplete="nickname"></div>
           <div><label for="email">Email</label><input type="email" id="email" name="email" placeholder="tu@email.com" autocomplete="email"></div>
         </div>
-        <label class="check"><input type="checkbox" id="ok" name="consent"><span>Acepto recibir novedades de Cyber Academy por email, según la <a href="privacidad.html" target="_blank" rel="noopener">política de privacidad</a>. Puedo darme de baja cuando quiera.</span></label>
+        <label class="check"><input type="checkbox" id="ok" name="consent"> Acepto recibir novedades de Cyber Academy por email. Puedo darme de baja cuando quiera.</label>
         <div class="perk"><b>Recompensa:</b> al sumarte desbloqueás el rango <b>Recluta</b> y XP de bienvenida cuando abra el curso completo.</div>
         <p class="msg" id="msg"></p>
       </form>
@@ -134,15 +127,13 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
         <section class="step glass">
           <h2><b class="o">2</b>Aportá a la próxima Forja</h2>
           <p class="sub">El libro es gratis, pero hacerlo no. Si te sirvió, podés aportar lo que quieras: ayuda a crear más misiones y contenido libre.</p>
-          <!-- CONFIGURAR: link de donación (Mercado Pago, Cafecito, etc.) en DONATE_URL -->
-          <a class="btn btn--ghost" id="donate" href="#" target="_blank" rel="noopener">💜 Hacer un aporte</a>
+                    <a class="btn btn--ghost" id="donate" href="https://cafecito.app/revoluxor" target="_blank" rel="noopener">💜 Hacer un aporte</a>
         </section>
         <section class="step glass">
           <h2><b class="o">3</b>Vestí la Academy</h2>
           <p class="sub">Stickers, remeras y más para llevar tu rango puesto. Cada compra financia nuevos contenidos.</p>
           <div class="merch" aria-hidden="true"><span>Stickers</span><span>Remera</span><span>Buzo</span></div>
-          <!-- CONFIGURAR: link de la tienda en MERCH_URL -->
-          <a class="btn btn--ghost" id="merch" href="#" target="_blank" rel="noopener">🛍️ Ver el merch</a>
+                    <a class="btn btn--ghost" id="merch" href="https://cafecito.app/revoluxor" target="_blank" rel="noopener">🛍️ Ver el merch</a>
         </section>
       </div>
     </div>
@@ -158,7 +149,7 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
       <ul class="lines"><li>Formato PDF / E-Book</li><li>12 capítulos, ejercicios y glosario</li><li>Acceso inmediato</li></ul>
       <div class="total"><span>Total</span><strong>Gratis</strong></div>
       <a class="btn btn--block" id="dl" href="assets/HACKER_Manual_del_Forjador_Digital.pdf" download>Descargar ahora →</a>
-      <p class="legal">Al descargar declaro que tengo edad legal o que cuento con la autorización de un adulto responsable. El email es opcional y solo se usará si aceptás recibir novedades; si sos menor de 18, dejalo solo con permiso de un adulto responsable. Más info en la <a href="privacidad.html">política de privacidad</a>.</p>
+      <p class="legal">Al descargar declaro que tengo edad legal o que cuento con la autorización de un adulto responsable. El email es opcional y solo se usará si aceptás recibir novedades. Más info en la <a href="privacidad.html">política de privacidad</a>.</p>
     </aside>
   </div>
 </main>
@@ -166,8 +157,8 @@ input:focus{outline:0;border-color:var(--primary);box-shadow:0 0 0 3px rgba(112,
 <script>
   // ═══ CONFIGURACIÓN (completar antes de publicar) ═══
   const FORM_ENDPOINT = 'https://formspree.io/f/TU_ID';          // para guardar emails (formspree.io u otro)
-  const DONATE_URL    = 'https://link.mercadopago.com.ar/TU_LINK'; // o cafecito.app/tu-usuario
-  const MERCH_URL     = 'https://tutienda.com/merch';
+  const DONATE_URL    = 'https://cafecito.app/revoluxor';
+  const MERCH_URL     = 'https://cafecito.app/revoluxor';
   const SITE_URL      = location.origin + location.pathname.replace('descarga.html','');
 
   document.getElementById('donate').href = DONATE_URL;
